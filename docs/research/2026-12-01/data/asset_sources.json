@@ -1,6 +1,6 @@
 {
   "checked_at": "2026-12-01",
-  "scope": "Incremental asset research; 16 new proposals A50-A65. No downloads, purchases, asset imports or GitHub mutations in this pass.",
+  "scope": "Incremental asset research; 16 new proposals A50-A65. No asset downloads, purchases or Unreal imports in this pass.",
   "repository_authority": {
     "commit": "16b37cb74df664ba6950c3f612684579785674ca",
     "branch": "devspideyy/prop-pack",

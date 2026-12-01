@@ -23,7 +23,7 @@
     {
       "id": "UE-S04",
       "title": "LevelEditorSubsystem",
-      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/LevelEditorSubsystem",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/LevelEditorSubsystem?application_version=5.8",
       "supports": "5.8 API: new_level, is_in_play_in_editor, save_current_level."
     },
     {
@@ -35,25 +35,25 @@
     {
       "id": "UE-S06",
       "title": "EditorLoadingAndSavingUtils",
-      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/EditorLoadingAndSavingUtils",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/EditorLoadingAndSavingUtils?application_version=5.8",
       "supports": "Dirty map/content package inspection before creating a new level."
     },
     {
       "id": "UE-S07",
       "title": "StaticMesh",
-      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/StaticMesh",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/StaticMesh?application_version=5.8",
       "supports": "get_bounds returns BoxSphereBounds."
     },
     {
       "id": "UE-S08",
       "title": "LocalLightComponent",
-      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/LocalLightComponent",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/LocalLightComponent?application_version=5.8",
       "supports": "set_attenuation_radius and set_intensity_units."
     },
     {
       "id": "UE-S09",
       "title": "PointLightComponent",
-      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/PointLightComponent",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/PointLightComponent?application_version=5.8",
       "supports": "Point light properties and component inheritance."
     },
     {
@@ -101,13 +101,13 @@
     {
       "id": "UE-S17",
       "title": "Paths",
-      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/Paths",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/Paths?application_version=5.8",
       "supports": "Project content directory and relative-to-absolute filesystem path conversion."
     },
     {
       "id": "UE-S18",
       "title": "AssetRegistryHelpers",
-      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/AssetRegistryHelpers",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/AssetRegistryHelpers?application_version=5.8",
       "supports": "get_asset_registry access."
     }
   ]

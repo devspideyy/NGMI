@@ -1,0 +1,22 @@
+{
+  "checked_at": "2026-12-01",
+  "repository": "https://github.com/devspideyy/NGMI",
+  "main_sha": "8981bcd8c43a10903762e959bbad90ea1e311819",
+  "full_script_sha": "dc23e08ccd2507c441e356909e06f99e098abcd4",
+  "story_drive_sha": "3716233d3394d0cb9a72c55564e94d0c0fb8d601",
+  "prop_pack_sha": "16b37cb74df664ba6950c3f612684579785674ca",
+  "research_pr": 3,
+  "research_head_at_start": "7a33b434d069fa5c1a575b0eb9f80add9c11b6c4",
+  "research_pr_state_at_start": "open",
+  "mergeable_at_start": true,
+  "visibility_observed": "public",
+  "engine_project_found": false,
+  "engine_execution_performed": false,
+  "evidence": [
+    "https://api.github.com/repos/devspideyy/NGMI/branches?per_page=100",
+    "https://api.github.com/repos/devspideyy/NGMI/pulls/3",
+    "https://api.github.com/repos/devspideyy/NGMI/issues/3/comments",
+    "https://api.github.com/repos/devspideyy/NGMI/pulls/3/reviews",
+    "https://api.github.com/repos/devspideyy/NGMI/git/trees/16b37cb74df664ba6950c3f612684579785674ca?recursive=1"
+  ]
+}

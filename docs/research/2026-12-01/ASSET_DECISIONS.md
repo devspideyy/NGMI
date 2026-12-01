@@ -162,4 +162,3 @@ After a playable, packaged L3 slice proves its route, press encounter, rescue, p
 5. **Attach each acquisition to an acceptance result.** Record what it replaces, the exact files/terms/version, the test scene, unresolved issues and the owner decision. A candidate advances when it works in the slice's material and performance conditions.
 
 The resulting route protects the game's strongest existing material while addressing the gaps the original prop pack cannot solve: coherent architecture, readable lighting, usable surfaces and reliable animated characters.
-

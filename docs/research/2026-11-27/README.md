@@ -27,3 +27,7 @@ The prop snapshot documents 79 manifest entries plus Headgear, 80 FBX and 80 GLB
 5. The repository currently reports public visibility despite its private-only documentation. No raw third-party assets, screenshots from licensed packs, binaries or secrets are included here. Owner should check visibility before importing licensed content.
 
 This PR is an editable, text-first handoff derived from the research dossier and register. It is not the original PDF/XLSX/ZIP or an Unreal implementation; asset downloads and original binary deliverables are not checked in.
+
+## Production continuation
+
+The [1 December continuation](../2026-12-01/README.md) adds concrete asset decisions, a floor-by-floor art/atmosphere guide, music and sound research, and a source-controlled UE5 editor blockout starter. Read it after this campaign baseline.
