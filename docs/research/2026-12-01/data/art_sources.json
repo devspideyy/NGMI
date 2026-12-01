@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "research_date": "2026-12-01",
+  "documentation_caveat": "Epic URLs are live; some display5.9 preview documentation. Verify settings in the team's selected stable candidate; this research makes no engine execution claim.",
+  "original_work_note": "Floor themes, wear recipes, lighting compositions, acceptance checks, shot placements and art backlog are original proposals informed by cited sources.",
+  "sources": [
+    {
+      "id": "R_ART",
+      "type": "repository",
+      "url": "https://github.com/devspideyy/NGMI/blob/16b37cb74df664ba6950c3f612684579785674ca/docs/ART_DIRECTION.md",
+      "supports": "Realistic material style, recurring green, exact floor contrasts and accessibility intent.",
+      "limits": "Existing numerical lighting suggestions are not tested UE settings or Three.js conversion.",
+      "verified_on": "2026-12-01"
+    },
+    {
+      "id": "R_LEVELS",
+      "type": "repository",
+      "url": "https://github.com/devspideyy/NGMI/blob/16b37cb74df664ba6950c3f612684579785674ca/docs/LEVELS.md",
+      "supports": "Eight floors, setting, host/objective/encounter and art motifs.",
+      "limits": "Original floor timing is superseded for research planning only by proposed 180-minute schedule.",
+      "verified_on": "2026-12-01"
+    },
+    {
+      "id": "R_SCRIPT",
+      "type": "repository",
+      "url": "https://github.com/devspideyy/NGMI/blob/16b37cb74df664ba6950c3f612684579785674ca/docs/SCRIPT.md",
+      "supports": "Cage above furnace, bonk/PING handoff, floor set pieces, L5 sincere pause, silent last lift and finale.",
+      "limits": "Script establishes intended events, not implemented scenes.",
+      "verified_on": "2026-12-01"
+    },
+    {
+      "id": "R_DETAILS",
+      "type": "repository",
+      "url": "https://github.com/devspideyy/NGMI/blob/16b37cb74df664ba6950c3f612684579785674ca/docs/DETAILS.md",
+      "supports": "Existing wall jokes, causal props, surface audio identities, environmental storytelling and reduced-effects intentions.",
+      "limits": "New wear/placement recipes are original proposals; old effort labels not adopted as estimates.",
+      "verified_on": "2026-12-01"
+    },
+    {
+      "id": "R_SCARES",
+      "type": "repository",
+      "url": "https://github.com/devspideyy/NGMI/blob/16b37cb74df664ba6950c3f612684579785674ca/docs/JUMPSCARES.md",
+      "supports": "Scare/breath/joke rule and final-lift exception; existing JS IDs.",
+      "limits": "No new scares added or empirical scare frequency asserted.",
+      "verified_on": "2026-12-01"
+    },
+    {
+      "id": "R_PROPS",
+      "type": "repository",
+      "url": "https://github.com/devspideyy/NGMI/blob/16b37cb74df664ba6950c3f612684579785674ca/art/props/PROP_LIST.csv",
+      "supports": "Exact existing candidate mesh IDs and manifest dimensions.",
+      "limits": "Not import certification or a current visual review.",
+      "verified_on": "2026-12-01"
+    },
+    {
+      "id": "R_PROP_README",
+      "type": "repository",
+      "url": "https://github.com/devspideyy/NGMI/blob/16b37cb74df664ba6950c3f612684579785674ca/art/props/README.md",
+      "supports": "79 props plus Headgear; exported materials described as placeholders.",
+      "limits": "No generators executed; old thumbnails unavailable in resumed scratch.",
+      "verified_on": "2026-12-01"
+    },
+    {
+      "id": "R_POWERS",
+      "type": "repository",
+      "url": "https://github.com/devspideyy/NGMI/blob/16b37cb74df664ba6950c3f612684579785674ca/docs/CHARACTERS.md",
+      "supports": "Five earned powers; Before Form six seconds invisibility and cannot attack; separate Touch Grass ultimate.",
+      "limits": "No geometry/collision shrink or new mechanics inferred.",
+      "verified_on": "2026-12-01"
+    },
+    {
+      "id": "R_PRIOR_PLAN",
+      "type": "repository",
+      "url": "https://github.com/devspideyy/NGMI/blob/7a33b434d069fa5c1a575b0eb9f80add9c11b6c4/docs/research/2026-11-27/CAMPAIGN.md",
+      "supports": "Proposed 180-minute budget and 12–15-minute L3 slice distinction.",
+      "limits": "Proposal, not canonical timing change or measured playthrough.",
+      "verified_on": "2026-12-01"
+    },
+    {
+      "id": "W_HORROR",
+      "type": "primary_developer_article",
+      "url": "https://frictionalgames.com/2019-10-9-years-9-lessons-on-horror/",
+      "supports": "Horror experience needs more than isolated jump scares and encounters.",
+      "application": "Support suspense, agency and narrative context; do not add more random scares.",
+      "limits": "Article read; NGMI-specific proposals are original.",
+      "verified_on": "2026-12-01"
+    },
+    {
+      "id": "W_GAPS",
+      "type": "primary_developer_article",
+      "url": "https://frictionalgames.com/2017-06-gaps-of-the-imagination/",
+      "supports": "Suggestive sensory/spatial gaps can engage imagination; unexplored spaces need credible clues.",
+      "application": "Partial views and changed returns while keeping essential navigation readable.",
+      "limits": "No empirical efficacy claimed.",
+      "verified_on": "2026-12-01"
+    },
+    {
+      "id": "W_PILLARS",
+      "type": "primary_developer_article",
+      "url": "https://frictionalgames.com/2013-12-the-five-foundational-design-pillars-of-soma/",
+      "supports": "Placed details and player actions should make sense inside the story world.",
+      "application": "Causal wear and prop vignettes consistent with clinic premise.",
+      "limits": "Do not copy SOMA's production scale or creature architecture.",
+      "verified_on": "2026-12-01"
+    },
+    {
+      "id": "W_ENV_STORY",
+      "type": "primary_speaker_slides",
+      "url": "https://www.worch.com/files/gdc/What_Happened_Here_Web_Notes_Small.pdf",
+      "supports": "Discernible event chains and scenes echoing the larger premise; particularly PDF pages42–53.",
+      "application": "Intent/interruption/evidence notes for each vignette.",
+      "limits": "PDF text/slides reviewed; full talk not claimed watched.",
+      "verified_on": "2026-12-01"
+    },
+    {
+      "id": "W_SOUND",
+      "type": "primary_developer_article",
+      "url": "https://frictionalgames.com/2015-09-soma-behind-the-sound/",
+      "supports": "Distinct sonic spaces and grounded source character.",
+      "application": "Visual materials/source placements agree with floor sound identity.",
+      "limits": "No need to imitate SOMA's asset count or recording pipeline.",
+      "verified_on": "2026-12-01"
+    },
+    {
+      "id": "W_LAYERS",
+      "type": "primary_developer_interview",
+      "url": "https://www.unrealengine.com/developer-interviews/layers-of-fear-reimagines-horror-with-unreal-engine-5?lang=en",
+      "supports": "Anshar describes story-led player light and level-lighting iteration.",
+      "application": "Test Kevin's phone torch in real level composition early.",
+      "limits": "Historical interview; no current engine compatibility claim derived.",
+      "verified_on": "2026-12-01"
+    },
+    {
+      "id": "E_PBR",
+      "type": "epic_documentation",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/physically-based-materials-in-unreal-engine",
+      "supports": "Core PBR inputs and roughness controlling reflection sharpness.",
+      "application": "Shared material tests and causal roughness variation.",
+      "limits": "NGMI roughness bands are original audition values, not measured values.",
+      "verified_on": "2026-12-01"
+    },
+    {
+      "id": "E_EXPOSURE",
+      "type": "epic_documentation",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/auto-exposure-in-unreal-engine",
+      "supports": "Manual/adaptive exposure differences and local exposure controls.",
+      "application": "Reproducible exposure comparison, then controlled adaptation tests.",
+      "limits": "No universal EV or measured scene values given.",
+      "verified_on": "2026-12-01"
+    },
+    {
+      "id": "E_EMISSIVE",
+      "type": "epic_documentation",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/using-the-emissive-material-input-in-unreal-engine",
+      "supports": "Small bright emissive sources can produce Lumen noise; bloom independently tunable.",
+      "application": "Pair important emissive fixture appearance with controlled real light.",
+      "limits": "No noise or performance measurement claimed for NGMI.",
+      "verified_on": "2026-12-01"
+    },
+    {
+      "id": "E_FOG",
+      "type": "epic_documentation",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/volumetric-fog-in-unreal-engine",
+      "supports": "Temporal reprojection can trail fast-changing lights; per-light volumetric contribution control.",
+      "application": "Torch/flash motion comparisons and fog-off readability test.",
+      "limits": "No old hardware timing copied; settings must be checked in selected version.",
+      "verified_on": "2026-12-01"
+    },
+    {
+      "id": "E_DECALS",
+      "type": "epic_documentation",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/decal-materials-in-unreal-engine",
+      "supports": "Decals modify local material characteristics; receiving material affects result.",
+      "application": "Small causal wear library and readable signage.",
+      "limits": "No universal cost or automatic receiver behavior assumed.",
+      "verified_on": "2026-12-01"
+    }
+  ]
+}

@@ -1,0 +1,701 @@
+{
+  "schema_version": 1,
+  "research_date": "2026-12-01",
+  "kind": "proposed_scene_review_views",
+  "source_commit": "16b37cb74df664ba6950c3f612684579785674ca",
+  "view_count": 24,
+  "scope_note": "These views inspect existing scenes and beats; they add no campaign rooms, runtime minutes or compulsory cinematic cameras.",
+  "implementation_status": "Not built or playtested. Runtime mechanics, animation, AI and collisions require separate implementation and validation.",
+  "l3_constraints": [
+    "Cage begins hanging above furnace.",
+    "Rescue landing TargetPoint is only a marker.",
+    "Open scaffold roof is temporary for sightline inspection.",
+    "Control/press/cage/shortcut/squad events remain proposed contracts.",
+    "Before Form never changes body or capsule size."
+  ],
+  "shots": [
+    {
+      "shot_id": "S_P_01",
+      "floor_id": "P",
+      "area": "Clinic approach",
+      "name": "Clinic approach",
+      "status": "proposed_review_view_not_additional_room_or_cutscene",
+      "purpose": "Establish destination and unease.",
+      "existing_prop_ids": [
+        "SM_NeonSign_Ascension"
+      ],
+      "framing_proposal": "Headlight-lit near road frames distant clinic; green window is secondary to the building silhouette.",
+      "lighting_proposal": "Cold sky and headlight white; isolated clinic green.",
+      "navigation_guardrail": "Reachable road, gate and parking edges need geometry with parallax.",
+      "story_or_comedy_proposal": "Use existing spatial billboard/arrival evidence, not a new outdoor district.",
+      "audio_handoff": "Leave room for existing road encounter and radio/dialogue.",
+      "acceptance_check": "Destination and near road are clear without bloom; distant image is not mistaken for traversable terrain.",
+      "source_script_sections": [
+        "P.2",
+        "P.3",
+        "P.4"
+      ],
+      "source_ids": [
+        "R_SCRIPT",
+        "R_ART",
+        "R_PROPS"
+      ],
+      "camera_constraint": "Use normal player-height view and test alternate FOV; no compulsory camera lock."
+    },
+    {
+      "shot_id": "S_L1_01",
+      "floor_id": "L1",
+      "area": "Reception first read",
+      "name": "Reception first read",
+      "status": "proposed_review_view_not_additional_room_or_cutscene",
+      "purpose": "Orient the player to institution and goal.",
+      "existing_prop_ids": [
+        "SM_ReceptionDesk",
+        "SM_TicketMachine",
+        "SM_NowServingDisplay",
+        "SM_DeskBell"
+      ],
+      "framing_proposal": "Desk anchors middle distance; ticket at approach; elevator readable beyond.",
+      "lighting_proposal": "Dirty white task light and restrained green ownership accents.",
+      "navigation_guardrail": "Bell and lift are identifiable before their encounter use.",
+      "story_or_comedy_proposal": "Discarded 5 tickets connect the joke to repeated waiting.",
+      "audio_handoff": "Keep Brenda's chair turn and line free of PA competition.",
+      "acceptance_check": "Viewer can point to desk, number machine and lift.",
+      "source_script_sections": [
+        "1.1",
+        "1.6"
+      ],
+      "source_ids": [
+        "R_SCRIPT",
+        "R_ART",
+        "R_PROPS"
+      ],
+      "camera_constraint": "Use normal player-height view and test alternate FOV; no compulsory camera lock."
+    },
+    {
+      "shot_id": "S_L1_02",
+      "floor_id": "L1",
+      "area": "Sink and consultation return",
+      "name": "Sink and consultation return",
+      "status": "proposed_review_view_not_additional_room_or_cutscene",
+      "purpose": "Teach safe action and changed return.",
+      "existing_prop_ids": [
+        "SM_SinkStation",
+        "SM_RingLight"
+      ],
+      "framing_proposal": "Sink and complete ring circle frame one clear standing area.",
+      "lighting_proposal": "Stable useful light; low visual noise around prompts.",
+      "navigation_guardrail": "Recovery state distinguished by shape and feedback, not green alone.",
+      "story_or_comedy_proposal": "Use existing skincare/test props without new medical instructions.",
+      "audio_handoff": "Routine prompts have space between optional jokes.",
+      "acceptance_check": "Four steps readable with colour absent and effects reduced.",
+      "source_script_sections": [
+        "1.2",
+        "1.4",
+        "1.5"
+      ],
+      "source_ids": [
+        "R_SCRIPT",
+        "R_ART",
+        "R_PROPS"
+      ],
+      "camera_constraint": "Use normal player-height view and test alternate FOV; no compulsory camera lock."
+    },
+    {
+      "shot_id": "S_L2_01",
+      "floor_id": "L2",
+      "area": "Expander shelf and empty rack",
+      "name": "Expander shelf and empty rack",
+      "status": "proposed_review_view_not_additional_room_or_cutscene",
+      "purpose": "Build the existing orthodontic scare from evidence.",
+      "existing_prop_ids": [
+        "SM_SpecimenJar",
+        "SM_PalateExpander",
+        "SM_HeadgearRack"
+      ],
+      "framing_proposal": "Rows establish repetition; empty hook and one shelf gap interrupt it.",
+      "lighting_proposal": "Teal shelf illumination against dark recess; glass highlights restrained.",
+      "navigation_guardrail": "Do not hide a required exit behind the display.",
+      "story_or_comedy_proposal": "Clean empty hook suggests missing Headgear before its appearance.",
+      "audio_handoff": "Quarter-turn click distinct from unrelated ambient ticks.",
+      "acceptance_check": "Empty hook and return difference are readable without a cut.",
+      "source_script_sections": [
+        "2.2b"
+      ],
+      "source_ids": [
+        "R_SCRIPT",
+        "R_ART",
+        "R_PROPS"
+      ],
+      "camera_constraint": "Use normal player-height view and test alternate FOV; no compulsory camera lock."
+    },
+    {
+      "shot_id": "S_L2_02",
+      "floor_id": "L2",
+      "area": "Dry edge and nest threshold",
+      "name": "Dry edge and nest threshold",
+      "status": "proposed_review_view_not_additional_room_or_cutscene",
+      "purpose": "Preview stealth space and refuge.",
+      "existing_prop_ids": [
+        "SM_Pipe_Valve",
+        "SM_MouthTape"
+      ],
+      "framing_proposal": "Dry continuous ledge leads through arches toward a recognizable refuge.",
+      "lighting_proposal": "Teal wet depth; subdued but continuous dry edge.",
+      "navigation_guardrail": "Sound-rule instruction and route survive reflection reduction.",
+      "story_or_comedy_proposal": "Use existing Headgear/Grandpa context rather than add a new lore puzzle.",
+      "audio_handoff": "Breathing and warning cues remain locatable under lecture dialogue.",
+      "acceptance_check": "Dry path and refuge can be indicated from the threshold.",
+      "source_script_sections": [
+        "2.3",
+        "2.3b",
+        "2.4"
+      ],
+      "source_ids": [
+        "R_SCRIPT",
+        "R_ART",
+        "R_PROPS"
+      ],
+      "camera_constraint": "Use normal player-height view and test alternate FOV; no compulsory camera lock."
+    },
+    {
+      "shot_id": "S_L3_01",
+      "floor_id": "L3",
+      "area": "Entry overlook",
+      "name": "Entry overlook",
+      "status": "proposed_review_view_not_additional_room_or_cutscene",
+      "purpose": "Make rescue understandable before machinery traversal.",
+      "existing_prop_ids": [
+        "SM_HangingCage",
+        "SM_Furnace",
+        "SM_BonkPress_Frame"
+      ],
+      "framing_proposal": "Foreground opening/rail, middle press route, cage hanging above furnace; control secondary.",
+      "lighting_proposal": "Furnace orange is focal; green service lights subordinate.",
+      "navigation_guardrail": "First safe turn and return landmark remain visible.",
+      "story_or_comedy_proposal": "Clavicoolar's calm pose contradicts his dangerous location, as scripted.",
+      "audio_handoff": "Furnace breath leaves room for first conversation.",
+      "acceptance_check": "Cage/furnace relationship, route and control are legible with fog off.",
+      "source_script_sections": [
+        "3.1",
+        "3.2"
+      ],
+      "source_ids": [
+        "R_SCRIPT",
+        "R_ART",
+        "R_PROPS"
+      ],
+      "camera_constraint": "Use normal player-height view and test alternate FOV; no compulsory camera lock."
+    },
+    {
+      "shot_id": "S_L3_02",
+      "floor_id": "L3",
+      "area": "Press lane warning position",
+      "name": "Press lane warning position",
+      "status": "proposed_review_view_not_additional_room_or_cutscene",
+      "purpose": "Teach cause, danger and JS_07 payoff.",
+      "existing_prop_ids": [
+        "SM_BonkPress_Frame",
+        "SM_BonkPress_Ram",
+        "SM_DaysSinceSign"
+      ],
+      "framing_proposal": "See ram footprint and sign from outside danger; retreat pocket shares view.",
+      "lighting_proposal": "Stable warning fixture; do not depend on a strobe.",
+      "navigation_guardrail": "Introductory close slam must not become an untaught lethal trap.",
+      "story_or_comedy_proposal": "Sign's zero flip is beside the impact, no injury detail.",
+      "audio_handoff": "Dedicated warning precedes BONK; optional PA waits.",
+      "acceptance_check": "Warning, impact and sign read in reduced-flicker mode.",
+      "source_script_sections": [
+        "3.2"
+      ],
+      "source_ids": [
+        "R_SCRIPT",
+        "R_ART",
+        "R_PROPS"
+      ],
+      "camera_constraint": "Use normal player-height view and test alternate FOV; no compulsory camera lock."
+    },
+    {
+      "shot_id": "S_L3_03",
+      "floor_id": "L3",
+      "area": "Lower control approach",
+      "name": "Lower control approach",
+      "status": "proposed_review_view_not_additional_room_or_cutscene",
+      "purpose": "Connect action to cage without clutter.",
+      "existing_prop_ids": [
+        "SM_Pipe_Straight_200",
+        "SM_Pipe_Elbow_90",
+        "SM_Pipe_Valve"
+      ],
+      "framing_proposal": "Control housing stands clear against quiet wall; conduit visually relates it to cage.",
+      "lighting_proposal": "Modest task light and clean touch surfaces.",
+      "navigation_guardrail": "Decorative valves do not all imply puzzle interaction.",
+      "story_or_comedy_proposal": "Wear at the used control suggests repeated operation.",
+      "audio_handoff": "Control confirmation distinct from press warning.",
+      "acceptance_check": "Viewer identifies intended control without following a decorative dead end.",
+      "source_script_sections": [
+        "3.2"
+      ],
+      "source_ids": [
+        "R_SCRIPT",
+        "R_ART",
+        "R_PROPS"
+      ],
+      "camera_constraint": "Use normal player-height view and test alternate FOV; no compulsory camera lock."
+    },
+    {
+      "shot_id": "S_L3_04",
+      "floor_id": "L3",
+      "area": "Cage and rescue landing",
+      "name": "Cage and rescue landing",
+      "status": "proposed_review_view_not_additional_room_or_cutscene",
+      "purpose": "Preserve source staging and handoff readability.",
+      "existing_prop_ids": [
+        "SM_HangingCage",
+        "SM_Furnace",
+        "SM_BonkHammer"
+      ],
+      "framing_proposal": "Pre-rescue cage hangs above furnace; clear landing marker is separate from this state.",
+      "lighting_proposal": "Warm side light retains face/jaw outline; green does not clip it.",
+      "navigation_guardrail": "Landing space and route need a real collision check later.",
+      "story_or_comedy_proposal": "Bonk remains cartoon star and small feedback; no realistic injury.",
+      "audio_handoff": "Keep authored exchange and quiet bonk intelligible.",
+      "acceptance_check": "Static scaffold explicitly labels landing/event target; no lowering or NPC behavior implied.",
+      "source_script_sections": [
+        "3.2",
+        "3.3"
+      ],
+      "source_ids": [
+        "R_SCRIPT",
+        "R_ART",
+        "R_PROPS"
+      ],
+      "camera_constraint": "Use normal player-height view and test alternate FOV; no compulsory camera lock."
+    },
+    {
+      "shot_id": "S_L3_05",
+      "floor_id": "L3",
+      "area": "Return loop and safe practice",
+      "name": "Return loop and safe practice",
+      "status": "proposed_review_view_not_additional_room_or_cutscene",
+      "purpose": "Introduce the earned power before pressure.",
+      "existing_prop_ids": [
+        "SM_RingLight",
+        "SM_PracticeHelmet",
+        "SM_BonkHammer"
+      ],
+      "framing_proposal": "Recognizable entry/service landmark returns; one clear practice subject beyond.",
+      "lighting_proposal": "Quieter stable lighting separates recovery from arena.",
+      "navigation_guardrail": "No decorative clutter inside turn or landing; no forced test under sniper fire.",
+      "story_or_comedy_proposal": "Practice uses the same Bone Smash presentation as the arena.",
+      "audio_handoff": "One clear activation acknowledgement; no repeating long gag.",
+      "acceptance_check": "Player can distinguish active power state and next route.",
+      "source_script_sections": [
+        "3.3"
+      ],
+      "source_ids": [
+        "R_SCRIPT",
+        "R_ART",
+        "R_PROPS"
+      ],
+      "camera_constraint": "Use normal player-height view and test alternate FOV; no compulsory camera lock."
+    },
+    {
+      "shot_id": "S_L3_06",
+      "floor_id": "L3",
+      "area": "Upper sniper catwalk",
+      "name": "Upper sniper catwalk",
+      "status": "proposed_review_view_not_additional_room_or_cutscene",
+      "purpose": "Stage four threats, cover and the signature PING.",
+      "existing_prop_ids": [
+        "SM_Catwalk_400",
+        "SM_RingLight"
+      ],
+      "framing_proposal": "Cover silhouettes and gaps frame squad positions; exit visible before activation.",
+      "lighting_proposal": "Warm/green scene continuity, neutral readable silhouettes; mirror optional.",
+      "navigation_guardrail": "Direct cue supplements JS_09 mirror dot; broad clear passages.",
+      "story_or_comedy_proposal": "First PING has quiet background and readable text; squad resignation route visible.",
+      "audio_handoff": "Warnings unaffected by PING/dialogue priority; original audio plan owns mix.",
+      "acceptance_check": "Threat/cover/exit readable with low reflections and reduced effects.",
+      "source_script_sections": [
+        "3.4"
+      ],
+      "source_ids": [
+        "R_SCRIPT",
+        "R_ART",
+        "R_PROPS"
+      ],
+      "camera_constraint": "Use normal player-height view and test alternate FOV; no compulsory camera lock."
+    },
+    {
+      "shot_id": "S_L3_07",
+      "floor_id": "L3",
+      "area": "Exit and changed rescue vista",
+      "name": "Exit and changed rescue vista",
+      "status": "proposed_review_view_not_additional_room_or_cutscene",
+      "purpose": "Pay off the rescue without another room.",
+      "existing_prop_ids": [
+        "SM_HangingCage",
+        "SM_ElevatorPanel"
+      ],
+      "framing_proposal": "From recovery see the now-empty cage and opened return route.",
+      "lighting_proposal": "Stable recovery emphasis; furnace still orients the space.",
+      "navigation_guardrail": "Lift prompt and approach remain clear.",
+      "story_or_comedy_proposal": "Preserve Clavicoolar's angle/puddle outro.",
+      "audio_handoff": "Let short outro resolve before elevator dialogue.",
+      "acceptance_check": "Comparison with entry image makes change evident; no extra encounter.",
+      "source_script_sections": [
+        "3.5",
+        "3.6"
+      ],
+      "source_ids": [
+        "R_SCRIPT",
+        "R_ART",
+        "R_PROPS"
+      ],
+      "camera_constraint": "Use normal player-height view and test alternate FOV; no compulsory camera lock."
+    },
+    {
+      "shot_id": "S_L4_01",
+      "floor_id": "L4",
+      "area": "Courtroom judgment frame",
+      "name": "Courtroom judgment frame",
+      "status": "proposed_review_view_not_additional_room_or_cutscene",
+      "purpose": "Present scale, scrutiny and action target.",
+      "existing_prop_ids": [
+        "SM_JudgeBench",
+        "SM_Scoreboard",
+        "SM_ScorePaddle_4",
+        "SM_OperatingLamp"
+      ],
+      "framing_proposal": "Judge dominates frontal axis; gallery frames without hiding routes.",
+      "lighting_proposal": "Cold white examination pool; dark readable paddle silhouettes.",
+      "navigation_guardrail": "Target and prompt remain visible through phases.",
+      "story_or_comedy_proposal": "Existing door-rating contrast gets one clear sightline.",
+      "audio_handoff": "Music switch cannot mask required timing cue.",
+      "acceptance_check": "Judge and gallery remain distinct at low effects.",
+      "source_script_sections": [
+        "4.1",
+        "4.2",
+        "4.3"
+      ],
+      "source_ids": [
+        "R_SCRIPT",
+        "R_ART",
+        "R_PROPS"
+      ],
+      "camera_constraint": "Use normal player-height view and test alternate FOV; no compulsory camera lock."
+    },
+    {
+      "shot_id": "S_L4_02",
+      "floor_id": "L4",
+      "area": "Chair return corridor",
+      "name": "Chair return corridor",
+      "status": "proposed_review_view_not_additional_room_or_cutscene",
+      "purpose": "Make the changed object and escape legible.",
+      "existing_prop_ids": [
+        "SM_DentalChair",
+        "SM_GiantCalipers"
+      ],
+      "framing_proposal": "Known corridor and chair lamp/wheel silhouette repeat from earlier view.",
+      "lighting_proposal": "Chair light adds threat but does not white out the path.",
+      "navigation_guardrail": "Known escape direction remains open and readable.",
+      "story_or_comedy_proposal": "Existing Chair scare and rating reply; no added chase maze.",
+      "audio_handoff": "Wheel/lamp identity supports warning independently of sting.",
+      "acceptance_check": "Chair recognized and route found without a forced camera turn.",
+      "source_script_sections": [
+        "4.2b"
+      ],
+      "source_ids": [
+        "R_SCRIPT",
+        "R_ART",
+        "R_PROPS"
+      ],
+      "camera_constraint": "Use normal player-height view and test alternate FOV; no compulsory camera lock."
+    },
+    {
+      "shot_id": "S_L5_01",
+      "floor_id": "L5",
+      "area": "Garden and escort anchor",
+      "name": "Garden and escort anchor",
+      "status": "proposed_review_view_not_additional_room_or_cutscene",
+      "purpose": "Establish exterior contrast and bounded darkness.",
+      "existing_prop_ids": [
+        "SM_BracesFence_200",
+        "SM_Tombstone_B_Gary",
+        "SM_Tombstone_F_Mum"
+      ],
+      "framing_proposal": "Crypt/dead tree establishes orientation; tower/wall keep clinic context.",
+      "lighting_proposal": "Blue broad forms; Oliver's useful cone carries escort detail.",
+      "navigation_guardrail": "Known anchors and broad forms survive dim states; no shrinking routes.",
+      "story_or_comedy_proposal": "Fresh flowers isolate Mum epitaph from joke density.",
+      "audio_handoff": "Exterior hush contrasts indoor floors; essential light-loss cue remains.",
+      "acceptance_check": "Roof context, escort direction and safe pause are understandable.",
+      "source_script_sections": [
+        "5.1",
+        "5.2"
+      ],
+      "source_ids": [
+        "R_SCRIPT",
+        "R_ART",
+        "R_PROPS"
+      ],
+      "camera_constraint": "Use normal player-height view and test alternate FOV; no compulsory camera lock."
+    },
+    {
+      "shot_id": "S_L5_02",
+      "floor_id": "L5",
+      "area": "Before Photo quiet resolution",
+      "name": "Before Photo quiet resolution",
+      "status": "proposed_review_view_not_additional_room_or_cutscene",
+      "purpose": "Protect the story's emotional pause.",
+      "existing_prop_ids": [
+        "SM_BeforePhoto_Boss"
+      ],
+      "framing_proposal": "Cracked original Kevin photo rests on grass with uncluttered foreground.",
+      "lighting_proposal": "Soft retained form; no compulsory white flash during sincere exchange.",
+      "navigation_guardrail": "No active threat or timed reading penalty added by art.",
+      "story_or_comedy_proposal": "Complete the existing pause before Oliver's authored release.",
+      "audio_handoff": "Wind and cricket; no random PA/chat.",
+      "acceptance_check": "Photo is recognizable and pause remains uninterrupted in all settings.",
+      "source_script_sections": [
+        "5.3",
+        "5.4"
+      ],
+      "source_ids": [
+        "R_SCRIPT",
+        "R_ART",
+        "R_PROPS"
+      ],
+      "camera_constraint": "Use normal player-height view and test alternate FOV; no compulsory camera lock."
+    },
+    {
+      "shot_id": "S_L6_01",
+      "floor_id": "L6",
+      "area": "Spa threshold and dry perimeter",
+      "name": "Spa threshold and dry perimeter",
+      "status": "proposed_review_view_not_additional_room_or_cutscene",
+      "purpose": "Communicate a breather and movement surfaces.",
+      "existing_prop_ids": [
+        "SM_SpaBench",
+        "SM_TowelStack",
+        "SM_ShowerHead"
+      ],
+      "framing_proposal": "Dry edge continues around pool; towels and seating give scale.",
+      "lighting_proposal": "Pink practicals and less oppressive local visibility.",
+      "navigation_guardrail": "Foam footprint distinct from merely reflective wet tile.",
+      "story_or_comedy_proposal": "Price-list joke placed where stopping is safe.",
+      "audio_handoff": "Soft steam and tile detail contrast L5.",
+      "acceptance_check": "Dry, wet and slippery regions distinguishable without colour alone.",
+      "source_script_sections": [
+        "6.1"
+      ],
+      "source_ids": [
+        "R_SCRIPT",
+        "R_ART",
+        "R_PROPS"
+      ],
+      "camera_constraint": "Use normal player-height view and test alternate FOV; no compulsory camera lock."
+    },
+    {
+      "shot_id": "S_L6_02",
+      "floor_id": "L6",
+      "area": "Flood and hose arena",
+      "name": "Flood and hose arena",
+      "status": "proposed_review_view_not_additional_room_or_cutscene",
+      "purpose": "Keep staged state changes readable.",
+      "existing_prop_ids": [
+        "SM_FoamBlob",
+        "SM_Pipe_Valve"
+      ],
+      "framing_proposal": "Pool boundary, water marks and unique hose silhouette share frame.",
+      "lighting_proposal": "Steam sits behind action; water reflections controlled.",
+      "navigation_guardrail": "Landing and dry option remain legible at every authored state.",
+      "story_or_comedy_proposal": "Existing slipping Ghoul/payoff never hides safe direction.",
+      "audio_handoff": "State sound confirms water rise without masking action.",
+      "acceptance_check": "Hose and route identifiable with reduced reflection/fog.",
+      "source_script_sections": [
+        "6.2"
+      ],
+      "source_ids": [
+        "R_SCRIPT",
+        "R_ART",
+        "R_PROPS"
+      ],
+      "camera_constraint": "Use normal player-height view and test alternate FOV; no compulsory camera lock."
+    },
+    {
+      "shot_id": "S_L7_01",
+      "floor_id": "L7",
+      "area": "Runway audience first read",
+      "name": "Runway audience first read",
+      "status": "proposed_review_view_not_additional_room_or_cutscene",
+      "purpose": "Establish surveillance through performance.",
+      "existing_prop_ids": [
+        "SM_Runway_400",
+        "SM_Mannequin",
+        "SM_Mannequin_Hoodie",
+        "SM_StageSpotlight"
+      ],
+      "framing_proposal": "Bright stage between occupied dark rows; safe wings included.",
+      "lighting_proposal": "Magenta stage accents, readable near mannequin contours.",
+      "navigation_guardrail": "Wing path remains visible before head-turn scare.",
+      "story_or_comedy_proposal": "APPLAUSE with no response; whole-audience turn reserved for JS_19.",
+      "audio_handoff": "Selected creaks rather than constant crowd noise.",
+      "acceptance_check": "Stage, safe wings and near audience separate in silhouette.",
+      "source_script_sections": [
+        "7.1",
+        "7.3"
+      ],
+      "source_ids": [
+        "R_SCRIPT",
+        "R_ART",
+        "R_PROPS"
+      ],
+      "camera_constraint": "Use normal player-height view and test alternate FOV; no compulsory camera lock."
+    },
+    {
+      "shot_id": "S_L7_02",
+      "floor_id": "L7",
+      "area": "Backstage vent and mirror",
+      "name": "Backstage vent and mirror",
+      "status": "proposed_review_view_not_additional_room_or_cutscene",
+      "purpose": "Foreshadow Ferret and support ordinary walk payoff.",
+      "existing_prop_ids": [
+        "SM_VentGrate",
+        "SM_MirrorBulbs",
+        "SM_ScoreCard_NGMI"
+      ],
+      "framing_proposal": "Part-open vent and worn mirror patch are secondary clues on known route.",
+      "lighting_proposal": "Restrained bulbs keep notes legible without glare.",
+      "navigation_guardrail": "Do not introduce player vent traversal or narrow Before Form passage.",
+      "story_or_comedy_proposal": "Existing dressing notes and sandwich walk need no new pose cinematic.",
+      "audio_handoff": "Vent cue readable amid dialogue.",
+      "acceptance_check": "Vent clue is visible; ordinary player route remains clear.",
+      "source_script_sections": [
+        "7.2",
+        "7.3",
+        "7.4"
+      ],
+      "source_ids": [
+        "R_SCRIPT",
+        "R_ART",
+        "R_PROPS"
+      ],
+      "camera_constraint": "Use normal player-height view and test alternate FOV; no compulsory camera lock."
+    },
+    {
+      "shot_id": "S_E7_01",
+      "floor_id": "E7",
+      "area": "Silent final elevator",
+      "name": "Silent final elevator",
+      "status": "proposed_review_view_not_additional_room_or_cutscene",
+      "purpose": "Preserve the single deliberate no-laugh exception.",
+      "existing_prop_ids": [
+        "SM_ElevatorCRT",
+        "SM_ElevatorPanel"
+      ],
+      "framing_proposal": "Familiar cabin composition loses its usual advertising activity.",
+      "lighting_proposal": "Reduced-flicker alternative preserves readable cabin and event timing.",
+      "navigation_guardrail": "Exit direction remains stable; no new puzzle.",
+      "story_or_comedy_proposal": "No release joke added after JS_21.",
+      "audio_handoff": "Existing loop absent; Concierge proximity handled by audio plan.",
+      "acceptance_check": "Silence and source exception survive accessibility variants.",
+      "source_script_sections": [
+        "7.5"
+      ],
+      "source_ids": [
+        "R_SCRIPT",
+        "R_ART",
+        "R_PROPS"
+      ],
+      "camera_constraint": "Use normal player-height view and test alternate FOV; no compulsory camera lock."
+    },
+    {
+      "shot_id": "S_L8_01",
+      "floor_id": "L8",
+      "area": "Lens, mirror station and cover",
+      "name": "Lens, mirror station and cover",
+      "status": "proposed_review_view_not_additional_room_or_cutscene",
+      "purpose": "Make the finale's relationships legible.",
+      "existing_prop_ids": [
+        "SM_FrontCameraLens",
+        "SM_Notification_Platform",
+        "SM_ExitMirror"
+      ],
+      "framing_proposal": "Lens dominates, cover islands and protected mirror station occupy distinct zones.",
+      "lighting_proposal": "Phone white/blue with controlled green institutional accents.",
+      "navigation_guardrail": "Direct state icon supplements reflection; broad routes not new precision jumps.",
+      "story_or_comedy_proposal": "Scale up familiar ring/frame shapes without adding lore narration.",
+      "audio_handoff": "State transitions have clear audible confirmation.",
+      "acceptance_check": "Lens, cover, station and exit remain distinct at low reflections.",
+      "source_script_sections": [
+        "8.1",
+        "8.2"
+      ],
+      "source_ids": [
+        "R_SCRIPT",
+        "R_ART",
+        "R_PROPS"
+      ],
+      "camera_constraint": "Use normal player-height view and test alternate FOV; no compulsory camera lock."
+    },
+    {
+      "shot_id": "S_L8_02",
+      "floor_id": "L8",
+      "area": "Rear-camera control payoff",
+      "name": "Rear-camera control payoff",
+      "status": "proposed_review_view_not_additional_room_or_cutscene",
+      "purpose": "Support existing gum/flip solution.",
+      "existing_prop_ids": [
+        "SM_GrandpasGum",
+        "SM_FrontCameraLens",
+        "SM_ExitMirror"
+      ],
+      "framing_proposal": "Readable control and lens state share action view; exit remains anchor.",
+      "lighting_proposal": "Reduced-flash variant retains state change.",
+      "navigation_guardrail": "No essential clue solely in bloom, mirror or sudden photo.",
+      "story_or_comedy_proposal": "Preserve original rear-camera weakness; art does not change ending score.",
+      "audio_handoff": "Finale cues prioritized by audio contract.",
+      "acceptance_check": "Control affordance and successful flip are unambiguous.",
+      "source_script_sections": [
+        "8.2",
+        "8.3"
+      ],
+      "source_ids": [
+        "R_SCRIPT",
+        "R_ART",
+        "R_PROPS"
+      ],
+      "camera_constraint": "Use normal player-height view and test alternate FOV; no compulsory camera lock."
+    },
+    {
+      "shot_id": "S_END_01",
+      "floor_id": "END",
+      "area": "Ordinary exterior release",
+      "name": "Ordinary exterior release",
+      "status": "proposed_review_view_not_additional_room_or_cutscene",
+      "purpose": "Pay off departure through reused surroundings.",
+      "existing_prop_ids": [
+        "SM_NeonSign_Ascension",
+        "SM_KevinPhone"
+      ],
+      "framing_proposal": "Reuse entrance/parking geometry with ordinary Kevin context.",
+      "lighting_proposal": "Calmer neutral exterior treatment appropriate to chosen ending.",
+      "navigation_guardrail": "No new district or traversal requirement.",
+      "story_or_comedy_proposal": "Preserve existing outcome and coda; original Kevin portrait continuity.",
+      "audio_handoff": "Let ending-specific dialogue resolve.",
+      "acceptance_check": "Ending staging reuses approved kit and does not alter outcome rules.",
+      "source_script_sections": [
+        "ENDINGS",
+        "POST-CREDITS"
+      ],
+      "source_ids": [
+        "R_SCRIPT",
+        "R_ART",
+        "R_PROPS"
+      ],
+      "camera_constraint": "Use normal player-height view and test alternate FOV; no compulsory camera lock."
+    }
+  ]
+}
