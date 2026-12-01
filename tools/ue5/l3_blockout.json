@@ -961,10 +961,10 @@
       "id": "exit_beacon",
       "location_m": [
         6,
-        35,
-        3.1
+        31.7,
+        6.2
       ],
-      "note": "Future chapter exit; no map travel is connected."
+      "note": "Future arena-facing visual beacon above raised exit. Data-level ray check only; needs a sign/light mesh and in-engine visibility test. Chapter trigger belongs inside the airlock."
     },
     {
       "id": "js_07_placeholder",
@@ -1089,8 +1089,8 @@
       "id": "exit_preview",
       "location_m": [
         6,
-        35,
-        6
+        31.5,
+        6.3
       ],
       "linear_color": [
         0.08,
@@ -1300,7 +1300,7 @@
     {
       "key": "J",
       "title": "Exit airlock",
-      "detail": "Beacon visible before encounter begins.",
+      "detail": "Future cue above arena-facing doorway; test in UE.",
       "at_xy_m": [
         6,
         35

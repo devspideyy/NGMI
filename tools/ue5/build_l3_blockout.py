@@ -168,8 +168,17 @@ def apply_to_editor(actors, level_path):
     dirty += list(unreal.EditorLoadingAndSavingUtils.get_dirty_content_packages())
     if dirty:
         raise RuntimeError('Save or discard existing unsaved work before generating a new map')
-    if unreal.EditorAssetLibrary.does_asset_exist(level_path):
-        raise RuntimeError(f'Refusing to overwrite existing map: {level_path}')
+    content_dir = Path(unreal.Paths.convert_relative_path_to_full(unreal.Paths.project_content_dir()))
+    package_file = content_dir / level_path.removeprefix('/Game/')
+    for extension in ('.umap', '.uasset'):
+        if package_file.with_suffix(extension).exists():
+            raise RuntimeError(f'Refusing to overwrite existing package file: {level_path}')
+    registry = unreal.AssetRegistryHelpers.get_asset_registry()
+    if registry.is_loading_assets():
+        raise RuntimeError('Wait for initial asset discovery to finish before generating a map')
+    if registry.get_assets_by_package_name(level_path, include_only_on_disk_assets=False,
+                                          skip_ar_filtered_assets=False):
+        raise RuntimeError(f'Refusing to overwrite existing package: {level_path}')
     cube = unreal.load_asset('/Engine/BasicShapes/Cube.Cube')
     if cube is None:
         raise RuntimeError('Engine BasicShapes/Cube is missing; no map was created')
@@ -285,6 +294,10 @@ def main(argv=None):
     report = {'schema_version': 1, 'layout': args.layout.name, 'actor_count': len(actors),
               'counts_by_kind': {k: sum(a['kind'] == k for a in actors) for k in ('box','light','marker','start')},
               'unreal_execution': False, 'actors': actors}
+    if args.apply:
+        apply_to_editor(actors, args.level_path)
+        report['unreal_execution'] = True
+        report['created_level'] = args.level_path
     if args.plan_out:
         args.plan_out.parent.mkdir(parents=True, exist_ok=True)
         args.plan_out.write_text(json.dumps(report, indent=2) + '\n', encoding='utf-8')
@@ -292,10 +305,6 @@ def main(argv=None):
         args.svg_out.parent.mkdir(parents=True, exist_ok=True)
         args.svg_out.write_text(render_svg(data, actors), encoding='utf-8')
     print(json.dumps({k:v for k,v in report.items() if k != 'actors'}, indent=2))
-    if args.apply:
-        apply_to_editor(actors, args.level_path)
-        report['unreal_execution'] = True
-        report['created_level'] = args.level_path
     return report
 
 

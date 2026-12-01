@@ -133,7 +133,7 @@
 <text x="520" y="436" class="label">I  Upper catwalk</text>
 <text x="545" y="453" class="small">Floor +3 m; four staged opponent markers.</text>
 <text x="520" y="475" class="label">J  Exit airlock</text>
-<text x="545" y="492" class="small">Beacon visible before encounter begins.</text>
+<text x="545" y="492" class="small">Future cue above arena-facing doorway; test in UE.</text>
 <text x="520" y="610" class="label">Read the study</text>
 <text x="520" y="636" class="small">Green rooms: ground floor. Amber: +3 m platforms.</text>
 <text x="520" y="658" class="small">Cyan: first route. Gold: rescue return and practice route.</text>

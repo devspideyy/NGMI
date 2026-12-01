@@ -1,0 +1,114 @@
+{
+  "checked_at": "2026-12-01",
+  "status": "Primary documentation checked; no engine execution",
+  "sources": [
+    {
+      "id": "UE-S01",
+      "title": "UE 5.8.4 hotfix",
+      "url": "https://forums.unrealengine.com/t/5-8-4-hotfix-released/2842775",
+      "supports": "Released stable candidate verified; not proof of future latest patch."
+    },
+    {
+      "id": "UE-S02",
+      "title": "UE 5.9 Preview 2",
+      "url": "https://forums.unrealengine.com/t/preview-2-unreal-engine-5-9-preview/2852840",
+      "supports": "Preview status and recommendation to test a copy."
+    },
+    {
+      "id": "UE-S03",
+      "title": "Editor Python",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/scripting-the-unreal-editor-using-python",
+      "supports": "Plugin setup and editor-only use; not runtime scripting."
+    },
+    {
+      "id": "UE-S04",
+      "title": "LevelEditorSubsystem",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/LevelEditorSubsystem",
+      "supports": "5.8 API: new_level, is_in_play_in_editor, save_current_level."
+    },
+    {
+      "id": "UE-S05",
+      "title": "EditorActorSubsystem",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/EditorActorSubsystem?application_version=5.8",
+      "supports": "Spawn actor from class/object."
+    },
+    {
+      "id": "UE-S06",
+      "title": "EditorLoadingAndSavingUtils",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/EditorLoadingAndSavingUtils",
+      "supports": "Dirty map/content package inspection before creating a new level."
+    },
+    {
+      "id": "UE-S07",
+      "title": "StaticMesh",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/StaticMesh",
+      "supports": "get_bounds returns BoxSphereBounds."
+    },
+    {
+      "id": "UE-S08",
+      "title": "LocalLightComponent",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/LocalLightComponent",
+      "supports": "set_attenuation_radius and set_intensity_units."
+    },
+    {
+      "id": "UE-S09",
+      "title": "PointLightComponent",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/PointLightComponent",
+      "supports": "Point light properties and component inheritance."
+    },
+    {
+      "id": "UE-S10",
+      "title": "Nanite overview",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/nanite-virtualized-geometry-in-unreal-engine",
+      "supports": "Material/instance/resolution/performance limits still require measurement."
+    },
+    {
+      "id": "UE-S11",
+      "title": "Emissive material",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/using-the-emissive-material-input-in-unreal-engine",
+      "supports": "Small/bright Lumen emissive sources can cause noise."
+    },
+    {
+      "id": "UE-S12",
+      "title": "Volumetric fog",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/volumetric-fog-in-unreal-engine",
+      "supports": "Fast-changing lights can leave temporal trails; per-light scattering control."
+    },
+    {
+      "id": "UE-S13",
+      "title": "Lumen performance",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/lumen-performance-guide-for-unreal-engine",
+      "supports": "Current version-dependent GI/reflection scalability; consult pinned engine settings."
+    },
+    {
+      "id": "UE-S14",
+      "title": "Saving and loading",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/saving-and-loading-your-game-in-unreal-engine",
+      "supports": "SaveGame data classes and save/load operations; proposed NGMI schema is original design."
+    },
+    {
+      "id": "UE-S15",
+      "title": "AI Perception",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/ai-perception-in-unreal-engine",
+      "supports": "Report Noise Event supplies AI hearing stimuli."
+    },
+    {
+      "id": "UE-S16",
+      "title": "Asset Registry",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/AssetRegistry?application_version=5.8",
+      "supports": "Package query includes in-memory asset data and can include platform-filtered assets; initial asset-discovery state."
+    },
+    {
+      "id": "UE-S17",
+      "title": "Paths",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/Paths",
+      "supports": "Project content directory and relative-to-absolute filesystem path conversion."
+    },
+    {
+      "id": "UE-S18",
+      "title": "AssetRegistryHelpers",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/AssetRegistryHelpers",
+      "supports": "get_asset_registry access."
+    }
+  ]
+}
