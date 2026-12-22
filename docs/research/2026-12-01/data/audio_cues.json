@@ -1,0 +1,972 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-01",
+  "status": "Proposal; no UE asset creation, audio audition or runtime validation",
+  "canonical_branch_sha": "16b37cb74df664ba6950c3f612684579785674ca",
+  "notes": [
+    "Semantic ranks are project priorities, not engine voice guarantees.",
+    "Timing values are proposed first-pass tests.",
+    "Music state, mix ducking and scare eligibility are independent controls.",
+    "Audible playback does not automatically report gameplay noise.",
+    "Five earned powers plus Kevin Touch Grass ultimate; Before Form keeps capsule unchanged.",
+    "L4 phase 3 hardstyle at 170 BPM and final-lift silence are canonical."
+  ],
+  "music_states": [
+    {
+      "name": "ResetOrLoading",
+      "priority": 100,
+      "entry": "Pause, death, load",
+      "exit": "Valid paused playback resumed, or world/audio rebuilt after death/load",
+      "rule": "Pause suspends valid audio; death/load stops stale components and tokens. Resume or rebuild as appropriate; retain user settings."
+    },
+    {
+      "name": "ProtectedStorySilence",
+      "priority": 95,
+      "entry": "Explicit chapter token",
+      "exit": "Named story completion or abort",
+      "rule": "Score/optional chatter suppressed; essential speech and hazard cues survive."
+    },
+    {
+      "name": "Boss",
+      "priority": 90,
+      "entry": "Confirmed boss phase",
+      "exit": "Defeat/surrender or chapter exit",
+      "rule": "Proximity updates cannot restart boss music."
+    },
+    {
+      "name": "Chase",
+      "priority": 80,
+      "entry": "Actual pursuit/attack",
+      "exit": "Proposed 6 s without pursuer/attack",
+      "rule": "Immediate brief onset; scheduled music join if practical."
+    },
+    {
+      "name": "Suspect",
+      "priority": 60,
+      "entry": "Proposed 1 s sustained investigation evidence",
+      "exit": "Proposed 5 s clear",
+      "rule": "Proposed 4 s minimum dwell; no distance-threshold chatter."
+    },
+    {
+      "name": "Explore",
+      "priority": 40,
+      "entry": "No higher owner",
+      "exit": "Higher valid request",
+      "rule": "Phrases alternate with authored 30–90 s unscored windows."
+    },
+    {
+      "name": "DiegeticOnly",
+      "priority": 20,
+      "entry": "Listening task/transition",
+      "exit": "Chapter directive",
+      "rule": "Replace or suppress the area Explore background request on entry, restore the proper background request on exit. Actual threat may still override; use ProtectedStorySilence for mandatory scripted silence."
+    },
+    {
+      "name": "Idle",
+      "priority": 0,
+      "entry": "No request",
+      "exit": "Valid request",
+      "rule": "Silence is valid fallback."
+    }
+  ],
+  "cue_events": [
+    {
+      "id": "AC001",
+      "floor": "Global",
+      "event": "Interaction accepted",
+      "canonical_reference": "GAME_DESIGN interaction",
+      "semantic_priority": 60,
+      "sound_brief": "One material click per accepted action; UI confirmation separate.",
+      "lifetime_save_accessibility_policy": "No held-button repeat; no pickup sound replay after restore.",
+      "acceptance": "Holding interact produces one transaction and one cue.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "Unchanged",
+      "director_state_requests": [],
+      "audio_actions": [
+        "Play one interaction confirmation."
+      ]
+    },
+    {
+      "id": "AC002",
+      "floor": "Global",
+      "event": "Low Face Rating",
+      "canonical_reference": "CHARACTERS Face Rating",
+      "semantic_priority": 85,
+      "sound_brief": "Short original warning motif, no permanent heartbeat. Proposed enter below 2.5, clear above 3.0 for 2 s, retrigger at least 8 s.",
+      "lifetime_save_accessibility_policy": "Recompute from restored rating; meter/caption is equivalent cue.",
+      "acceptance": "Threshold oscillation does not produce alarm chatter.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "Unchanged",
+      "director_state_requests": [],
+      "audio_actions": [
+        "Play threshold warning; retain current score."
+      ]
+    },
+    {
+      "id": "AC003",
+      "floor": "Global",
+      "event": "Power gift",
+      "canonical_reference": "CHARACTERS five earned powers",
+      "semantic_priority": 70,
+      "sound_brief": "Original five-note gift motif plus small character material accent.",
+      "lifetime_save_accessibility_policy": "One stable gift ID; already earned flag suppresses replay.",
+      "acceptance": "Reload retains power without another reward fanfare.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "Recovery",
+      "director_state_requests": [],
+      "audio_actions": [
+        "Play original gift accent without changing score owner."
+      ]
+    },
+    {
+      "id": "AC004",
+      "floor": "Global",
+      "event": "Routine Combo",
+      "canonical_reference": "CHARACTERS Routine Combo",
+      "semantic_priority": 65,
+      "sound_brief": "Four distinct confirmation taps; success resolves original motif.",
+      "lifetime_save_accessibility_policy": "No random pitch on timing information; icons and assist preserve input.",
+      "acceptance": "Music mute does not affect combo timing.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "Unchanged",
+      "director_state_requests": [],
+      "audio_actions": [
+        "Play input confirmations; timing is gameplay-owned."
+      ]
+    },
+    {
+      "id": "AC005",
+      "floor": "L2+",
+      "event": "Silent Mewing",
+      "canonical_reference": "CHARACTERS Silent Mewing",
+      "semantic_priority": 80,
+      "sound_brief": "Suppress intended player-world noise; optional UI start/end feedback excluded from AI hearing.",
+      "lifetime_save_accessibility_policy": "Restore ability before footsteps; visual active/stamina display; mic not required.",
+      "acceptance": "Gameplay noise events obey ability rule independently of sound sliders.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "Context",
+      "director_state_requests": [],
+      "audio_actions": [
+        "Apply explicit footstep/gameplay-noise suppression; optional UI feedback."
+      ]
+    },
+    {
+      "id": "AC006",
+      "floor": "L3+",
+      "event": "Bone Smash",
+      "canonical_reference": "CHARACTERS: 20 s headshot immunity",
+      "semantic_priority": 90,
+      "sound_brief": "Dry harmless cartoon tap, brief activation sound and restrained expiry cue.",
+      "lifetime_save_accessibility_policy": "Only accepted activation; restored remaining time; no lingering loop.",
+      "acceptance": "Sound never promises immunity against non-headshots.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "Unchanged",
+      "director_state_requests": [],
+      "audio_actions": [
+        "Play accepted ability start/end; retain current score."
+      ]
+    },
+    {
+      "id": "AC007",
+      "floor": "L5+",
+      "event": "Before Form",
+      "canonical_reference": "CHARACTERS: 6 s invisibility, no attack",
+      "semantic_priority": 80,
+      "sound_brief": "Hood cloth, short filtered exit/return cue; no size-change treatment.",
+      "lifetime_save_accessibility_policy": "Keep capsule; restore visibility/detection/attack; no old loop after load.",
+      "acceptance": "Death or reload cannot leave power mute or visibility state stuck.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "Unchanged",
+      "director_state_requests": [],
+      "audio_actions": [
+        "Play invisibility start/end; retain current score."
+      ]
+    },
+    {
+      "id": "AC008",
+      "floor": "L5+",
+      "event": "Smile Flash",
+      "canonical_reference": "CHARACTERS Smile Flash",
+      "semantic_priority": 85,
+      "sound_brief": "Short original glassy chirp on confirmed flash, no sustained piercing tone.",
+      "lifetime_save_accessibility_policy": "Only success edge; reduced-flash visual and stun icon remain.",
+      "acceptance": "Low-flash mode communicates identical stun.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "Unchanged",
+      "director_state_requests": [],
+      "audio_actions": [
+        "Play confirmed flash accent."
+      ]
+    },
+    {
+      "id": "AC009",
+      "floor": "Global",
+      "event": "Touch Grass ultimate",
+      "canonical_reference": "CHARACTERS Kevin: 5 s escape/full heal once per run",
+      "semantic_priority": 95,
+      "sound_brief": "Clinic withdraws; own outdoor air/grass and warm motif fragment; safe return.",
+      "lifetime_save_accessibility_policy": "Ultimate-used/full heal/return are atomic; distinguish secret ending.",
+      "acceptance": "Reload cannot grant another use; return recomputes actual danger state.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "Protected",
+      "director_state_requests": [
+        {
+          "when": "Ultimate escape begins",
+          "state": "ProtectedStorySilence",
+          "operation": "request"
+        }
+      ],
+      "audio_actions": [
+        "Acquire silence token for five-second escape.",
+        "Release token on return; re-evaluate current gameplay requests."
+      ]
+    },
+    {
+      "id": "AC010",
+      "floor": "Global",
+      "event": "Pause/death/load/retry",
+      "canonical_reference": "2026-11-27 UE5 checkpoint plan",
+      "semantic_priority": 100,
+      "sound_brief": "Solo pause suspends valid audio and clock progress. Death/load stops obsolete components and dialogue/duck tokens before rebuilding.",
+      "lifetime_save_accessibility_policy": "Resume pause without replaying speech; death/load rebuild semantic state. User settings persist.",
+      "acceptance": "Ten retries do not increase voices or retain ducking.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "ResetOrLoading",
+      "director_state_requests": [
+        {
+          "when": "Pause, death or load owns transition",
+          "state": "ResetOrLoading",
+          "operation": "request"
+        }
+      ],
+      "audio_actions": [
+        "Pause: suspend valid audio and clock progress, then resume.",
+        "Death/load: stop obsolete components, clear tokens and rebuild semantic state."
+      ]
+    },
+    {
+      "id": "AC011",
+      "floor": "Global",
+      "event": "Ordinary group chat",
+      "canonical_reference": "SCRIPT TXT_ section",
+      "semantic_priority": 30,
+      "sound_brief": "Soft phone buzz; normal chat has no voiced speech.",
+      "lifetime_save_accessibility_policy": "Existing3–5 min guidance only when eligible; discard stale optional backlog; save delivered IDs.",
+      "acceptance": "Joined allies only; suppress ambient chat in danger or protected scenes.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "Unchanged",
+      "director_state_requests": [],
+      "audio_actions": [
+        "Play buzz only when message delivery is permitted."
+      ]
+    },
+    {
+      "id": "AC012",
+      "floor": "Arrival",
+      "event": "Radio/drive/clinic",
+      "canonical_reference": "SCRIPT P.1–P.5; JS_00",
+      "semantic_priority": 65,
+      "sound_brief": "Own radio ident, wipers/rain/car, brake/selfie beat; clinic motif from destination.",
+      "lifetime_save_accessibility_policy": "Spatial triggers, not travel timer; captions and JS alternatives.",
+      "acceptance": "Looking elsewhere cannot erase required story information.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "DiegeticOnly",
+      "director_state_requests": [
+        {
+          "when": "Drive and radio segment; release area Explore request",
+          "state": "DiegeticOnly",
+          "operation": "request"
+        },
+        {
+          "when": "Clinic arrival after scene release",
+          "state": "Explore",
+          "operation": "request"
+        }
+      ],
+      "audio_actions": [
+        "Play location-authored radio/scare/arrival cues; save one-shot IDs."
+      ]
+    },
+    {
+      "id": "AC013",
+      "floor": "L1",
+      "event": "Waiting muzak and ring",
+      "canonical_reference": "LEVELS L1;SCRIPT 1.1–1.5",
+      "semantic_priority": 40,
+      "sound_brief": "Original polite electric-piano clinic motif, fluorescent bed; local safe-ring tone only on authored safe state.",
+      "lifetime_save_accessibility_policy": "Muzak leaves gaps; world speaker; clear ring sign/shape/UI.",
+      "acceptance": "Ordinary green fixtures cannot be mistaken for healing rings.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "Explore",
+      "director_state_requests": [
+        {
+          "when": "Waiting-room background state",
+          "state": "Explore",
+          "operation": "request"
+        }
+      ],
+      "audio_actions": [
+        "Play diegetic speaker cue; ambient sources independent of score."
+      ]
+    },
+    {
+      "id": "AC014",
+      "floor": "L1",
+      "event": "Brenda/bell/results",
+      "canonical_reference": "SCRIPT 1.6; JS_03",
+      "semantic_priority": 90,
+      "sound_brief": "Distinct serving call, stamp attack and bell; space for result punchline.",
+      "lifetime_save_accessibility_policy": "One story call; caption bell consequence; boss state restored.",
+      "acceptance": "Player identifies bell solution with dialogue and effects playing.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "Boss",
+      "director_state_requests": [
+        {
+          "when": "Brenda encounter begins",
+          "state": "Boss",
+          "operation": "request"
+        }
+      ],
+      "audio_actions": [
+        "Duck for essential speech; clear boss owner on result."
+      ]
+    },
+    {
+      "id": "AC015",
+      "floor": "L2",
+      "event": "Listening/Headgear/Silent Walk",
+      "canonical_reference": "SCRIPT 2.2–2.3b; JS_04–06",
+      "semantic_priority": 85,
+      "sound_brief": "Directional breathing, metal creak, rubber tension and footfalls; score sparse.",
+      "lifetime_save_accessibility_policy": "Caption heard category/direction without exposing unheard enemy identity.",
+      "acceptance": "Mono plus captions preserves stealth information.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "DiegeticOnly",
+      "director_state_requests": [
+        {
+          "when": "Listening task begins; release area Explore request",
+          "state": "DiegeticOnly",
+          "operation": "request"
+        }
+      ],
+      "audio_actions": [
+        "Replace the area background request with DiegeticOnly; restore the appropriate background request when listening ends.",
+        "Keep listening foreground clear; captions match audible cues."
+      ]
+    },
+    {
+      "id": "AC016",
+      "floor": "L2",
+      "event": "Lure/steam feedback",
+      "canonical_reference": "SCRIPT 2.4",
+      "semantic_priority": 100,
+      "sound_brief": "Object impact, enemy response, vent warning then steam.",
+      "lifetime_save_accessibility_policy": "One explicit gameplay noise event per accepted throw; audio slider independent.",
+      "acceptance": "Muting SFX never changes AI detection.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "Threat",
+      "director_state_requests": [
+        {
+          "when": "Giant Mouth Breather encounter active",
+          "state": "Boss",
+          "operation": "request"
+        }
+      ],
+      "audio_actions": [
+        "Report gameplay noise separately from sound playback."
+      ]
+    },
+    {
+      "id": "AC017",
+      "floor": "L2",
+      "event": "Lecture Chase / thanks",
+      "canonical_reference": "SCRIPT 2.3,2.5",
+      "semantic_priority": 90,
+      "sound_brief": "Authored Grandpa interruption; red-lever instruction protected; normal-voice thanks precedes source trombone joke.",
+      "lifetime_save_accessibility_policy": "No random PA over essential line; subtitles translate humming.",
+      "acceptance": "Lever instruction remains intelligible despite intended comic distraction.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "Chase then Protected",
+      "director_state_requests": [
+        {
+          "when": "Actual Lecture Chase pursuit",
+          "state": "Chase",
+          "operation": "request"
+        },
+        {
+          "when": "Post-boss normal-voice thanks",
+          "state": "ProtectedStorySilence",
+          "operation": "request"
+        }
+      ],
+      "audio_actions": [
+        "Protect lever instruction; release thanks-scene token after authored response."
+      ]
+    },
+    {
+      "id": "AC018",
+      "floor": "L3",
+      "event": "Arrival/furnace vista",
+      "canonical_reference": "SCRIPT 3.1; L3_CON_001",
+      "semantic_priority": 45,
+      "sound_brief": "Slow furnace breath, ventilation, distant metal; original clinic motif on tuned metal.",
+      "lifetime_save_accessibility_policy": "First vista cue once; world sources plus low stereo bed.",
+      "acceptance": "Cage speech and route remain clear at default mix.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "Explore",
+      "director_state_requests": [
+        {
+          "when": "Basement arrival background state",
+          "state": "Explore",
+          "operation": "request"
+        }
+      ],
+      "audio_actions": [
+        "Play short arrival phrase then leave unscored space."
+      ]
+    },
+    {
+      "id": "AC019",
+      "floor": "L3",
+      "event": "Press warn/strike/release",
+      "canonical_reference": "LEVELS L3;SCRIPT 3.2; JS_07",
+      "semantic_priority": 100,
+      "sound_brief": "Dry ratchet/pressure warning, cartoon BONK, clear release vent; timing from hazard phase.",
+      "lifetime_save_accessibility_policy": "Every damaging stroke warned; scare accent only once; visual warning unaffected by JS mode.",
+      "acceptance": "Music-on/off and Reduced/Off retain warning; audio never drives collision timing.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "Unchanged",
+      "director_state_requests": [],
+      "audio_actions": [
+        "Play phase warning, strike and release; never request a music change solely from the sound."
+      ]
+    },
+    {
+      "id": "AC020",
+      "floor": "L3",
+      "event": "Blob drop/split",
+      "canonical_reference": "SCRIPT 3.2; JS_08",
+      "semantic_priority": 75,
+      "sound_brief": "Soft rubber/jelly landing then two different squeaks; no realistic injury.",
+      "lifetime_save_accessibility_policy": "Voice cap follows gameplay split cap; remove voices with actors.",
+      "acceptance": "Several Blobs never mask press warning.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "Suspect/Threat",
+      "director_state_requests": [
+        {
+          "when": "Gameplay confirms investigation",
+          "state": "Suspect",
+          "operation": "request"
+        },
+        {
+          "when": "Gameplay confirms pursuit",
+          "state": "Chase",
+          "operation": "request"
+        }
+      ],
+      "audio_actions": [
+        "Cap optional voices; do not infer threat from audio playback."
+      ]
+    },
+    {
+      "id": "AC021",
+      "floor": "L3",
+      "event": "Cage conversation/control",
+      "canonical_reference": "SCRIPT 3.2; L3_CLAV_001–007",
+      "semantic_priority": 90,
+      "sound_brief": "Cage contact/chain load; score and furnace duck for route instruction.",
+      "lifetime_save_accessibility_policy": "Source cage hangs OVER furnace; safe listening position required; bark cooldown.",
+      "acceptance": "Prisoner and control route readable; load does not replay introduction.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "Explore ducked",
+      "director_state_requests": [
+        {
+          "when": "Cage objective background state",
+          "state": "Explore",
+          "operation": "request"
+        }
+      ],
+      "audio_actions": [
+        "Acquire/release dialogue duck; preserve hazard warnings."
+      ]
+    },
+    {
+      "id": "AC022",
+      "floor": "L3",
+      "event": "Gift tiny bonk",
+      "canonical_reference": "SCRIPT 3.3; L3_CLAV_019–020",
+      "semantic_priority": 95,
+      "sound_brief": "Music opens space for harmless tiny tap; motif follows reaction, not over it.",
+      "lifetime_save_accessibility_policy": "Stable gift flag; actor/VO timing; preserve source fictional framing.",
+      "acceptance": "Tap, reaction beat and power unlock read even with music muted.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "Protected",
+      "director_state_requests": [
+        {
+          "when": "Authored gift scene begins",
+          "state": "ProtectedStorySilence",
+          "operation": "request"
+        }
+      ],
+      "audio_actions": [
+        "Acquire/release gift silence token; play tiny BONK and gift accent."
+      ]
+    },
+    {
+      "id": "AC023",
+      "floor": "L3",
+      "event": "Sniper target acquisition",
+      "canonical_reference": "SCRIPT 3.4; L3_HH_001; JS_09",
+      "semantic_priority": 100,
+      "sound_brief": "World rifle/lock cue before shot; stagger four snipers information.",
+      "lifetime_save_accessibility_policy": "Laser/UI/caption equivalence; safe warning on phase restart.",
+      "acceptance": "Low graphics and mono give usable warning without mirror dependency.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "Boss",
+      "director_state_requests": [
+        {
+          "when": "Headhunter encounter confirmed",
+          "state": "Boss",
+          "operation": "request"
+        }
+      ],
+      "audio_actions": [
+        "Play protected directional telegraph; stagger sniper information."
+      ]
+    },
+    {
+      "id": "AC024",
+      "floor": "L3",
+      "event": "First TOO MUCH BONE PING",
+      "canonical_reference": "SCRIPT 3.4; L3_HH_002–003; L3_CLAV_012",
+      "semantic_priority": 100,
+      "sound_brief": "Clink then own bright metallic PING at normal pitch; music yields; reaction follows.",
+      "lifetime_save_accessibility_policy": "Damage-authoritative blocked-headshot event; first hero accent once; caption phrase.",
+      "acceptance": "One successful block yields one PING; slow motion does not ruin pitch/VO.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "Boss micro-break",
+      "director_state_requests": [],
+      "audio_actions": [
+        "Apply brief authored music opening; play hero PING once."
+      ]
+    },
+    {
+      "id": "AC025",
+      "floor": "L3",
+      "event": "Kevin PING/escalation",
+      "canonical_reference": "SCRIPT 3.4; JS_09; L3_HH_009–010",
+      "semantic_priority": 95,
+      "sound_brief": "Same PING family; later blocks shorter/softer with space for two-of-them exchange.",
+      "lifetime_save_accessibility_policy": "Rate-limit repeated pings; immunity must actually be active.",
+      "acceptance": "Simultaneous volley never exceeds authored hero moment.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "Boss",
+      "director_state_requests": [],
+      "audio_actions": [
+        "Play smaller repeated-block variations; retain current boss owner."
+      ]
+    },
+    {
+      "id": "AC026",
+      "floor": "L3",
+      "event": "Surrender/exit",
+      "canonical_reference": "SCRIPT 3.4–3.6; L3_HH_006–008",
+      "semantic_priority": 95,
+      "sound_brief": "Combat exits; rifle clatter and awkward footsteps carry joke; tiny unresolved cadence optional.",
+      "lifetime_save_accessibility_policy": "Persist boss-complete before delayed reactions; purge combat requests.",
+      "acceptance": "No chase loop or sniper warning resumes after surrender/reload.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "Recovery",
+      "director_state_requests": [
+        {
+          "when": "Surrender complete, encounter owners cleared",
+          "state": "Explore",
+          "operation": "request"
+        }
+      ],
+      "audio_actions": [
+        "Clear Boss/Chase owners and queued sniper cues before reactions."
+      ]
+    },
+    {
+      "id": "AC027",
+      "floor": "L4",
+      "event": "Mog timing and genre-switch boss",
+      "canonical_reference": "SCRIPT 4.2,4.3; L4_ANDR_013–015",
+      "semantic_priority": 95,
+      "sound_brief": "CANON: aggressive orchestra -> spoken stop -> smooth lounge jazz -> hardstyle at 170 BPM. Compose all from NGMI motif.",
+      "lifetime_save_accessibility_policy": "Mog Battle timing and boss score are separate systems; tempo/phase transitions explicit; assistance if timing required.",
+      "acceptance": "Preserve 170 BPM phase 3; no hidden shift in input success windows when music changes.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "Boss",
+      "director_state_requests": [
+        {
+          "when": "Androjenic boss phase confirmed",
+          "state": "Boss",
+          "operation": "request"
+        }
+      ],
+      "audio_actions": [
+        "Play canonical orchestral, lounge-jazz and 170 BPM hardstyle phase cues.",
+        "Stop music for the explicit spoken interruption.",
+        "Keep prior Mog Battle timing independent unless a new timed section is specified."
+      ]
+    },
+    {
+      "id": "AC028",
+      "floor": "L4",
+      "event": "Chair and earpiece release",
+      "canonical_reference": "SCRIPT 4.2b,4.4; JS_10–12",
+      "semantic_priority": 90,
+      "sound_brief": "Casters/motor/calipers; earpiece repeats four until physical destruction, then silence.",
+      "lifetime_save_accessibility_policy": "Chase state owns loop; defeat removes old requests.",
+      "acceptance": "Liberation clears chase/earpiece audio on reload.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "Chase then Recovery",
+      "director_state_requests": [
+        {
+          "when": "Chair pursuit confirmed",
+          "state": "Chase",
+          "operation": "request"
+        },
+        {
+          "when": "Earpiece defeat dialogue begins",
+          "state": "ProtectedStorySilence",
+          "operation": "request"
+        }
+      ],
+      "audio_actions": [
+        "Stop chase owner on defeat; play earpiece cue until destroyed; release story token."
+      ]
+    },
+    {
+      "id": "AC029",
+      "floor": "L5",
+      "event": "Graveyard/escort/light failure",
+      "canonical_reference": "SCRIPT 5.1–5.3; JS_13–16",
+      "semantic_priority": 90,
+      "sound_brief": "Exterior wind, grass/stone steps, sparse piano; readable light-failure cue.",
+      "lifetime_save_accessibility_policy": "Long unscored windows; light-meter/caption; restore escort state first.",
+      "acceptance": "Exterior sounds distinct; no only-audio route information.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "Explore/Threat",
+      "director_state_requests": [
+        {
+          "when": "Graveyard traversal",
+          "state": "Explore",
+          "operation": "request"
+        },
+        {
+          "when": "Actual escort pursuit",
+          "state": "Chase",
+          "operation": "request"
+        },
+        {
+          "when": "Before Photo boss confirmed",
+          "state": "Boss",
+          "operation": "request"
+        }
+      ],
+      "audio_actions": [
+        "Make listening gaps and light failure explicit; hazard information independent of score."
+      ]
+    },
+    {
+      "id": "AC030",
+      "floor": "L5",
+      "event": "Before Photo quiet beat",
+      "canonical_reference": "SCRIPT 5.4; L5_BP_004; L5_KEV_005",
+      "semantic_priority": 100,
+      "sound_brief": "Wind and one cricket under sincere words; no score, PA, random scare/chat. Warm note only after pocketing if approved.",
+      "lifetime_save_accessibility_policy": "Explicit silence token until authored Oliver release L5_OLI_007; clear safely on abort/load.",
+      "acceptance": "No unscripted comic interruption; pause remains meaningful.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "ProtectedStorySilence",
+      "director_state_requests": [
+        {
+          "when": "Sincere Before Photo scene begins",
+          "state": "ProtectedStorySilence",
+          "operation": "request"
+        }
+      ],
+      "audio_actions": [
+        "Suppress optional PA/chat/score; release token only at authored Oliver response or abort."
+      ]
+    },
+    {
+      "id": "AC031",
+      "floor": "L6",
+      "event": "Spa slide/bowling-pin entrance",
+      "canonical_reference": "SCRIPT 6.1–6.2; JS_17–18",
+      "semantic_priority": 65,
+      "sound_brief": "Sparse spa ident, wet tile and foam slide; softer collisions, moderate room echo.",
+      "lifetime_save_accessibility_policy": "Speed/contact-driven cues, bounded concurrency, motion settings.",
+      "acceptance": "Breather feels less oppressive; movement and hazards remain legible.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "Explore/lightThreat",
+      "director_state_requests": [
+        {
+          "when": "Spa traversal background state",
+          "state": "Explore",
+          "operation": "request"
+        }
+      ],
+      "audio_actions": [
+        "Play speed/contact foley with bounded concurrency."
+      ]
+    },
+    {
+      "id": "AC032",
+      "floor": "L6",
+      "event": "Flood stage/hose cut",
+      "canonical_reference": "SCRIPT 6.2",
+      "semantic_priority": 95,
+      "sound_brief": "Pump pressure increases by real stage; hose snap ends forced pumping.",
+      "lifetime_save_accessibility_policy": "One warning per stage; visual waterline; restore flood flags.",
+      "acceptance": "Music mute preserves hazard urgency; victory stops pump.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "Threat then Recovery",
+      "director_state_requests": [
+        {
+          "when": "Authored escape under active flood",
+          "state": "Chase",
+          "operation": "request"
+        },
+        {
+          "when": "Dylan encounter confirmed",
+          "state": "Boss",
+          "operation": "request"
+        },
+        {
+          "when": "Hose cut and encounter owners cleared",
+          "state": "Explore",
+          "operation": "request"
+        }
+      ],
+      "audio_actions": [
+        "Play stage warning once; stop forced pump and clear danger owners on resolution."
+      ]
+    },
+    {
+      "id": "AC033",
+      "floor": "L7",
+      "event": "Mannequins/vent drop",
+      "canonical_reference": "SCRIPT 7.1–7.2; JS_19–20",
+      "semantic_priority": 85,
+      "sound_brief": "One collective mechanism movement, then isolated vent flex/drop; no constant cheering.",
+      "lifetime_save_accessibility_policy": "Authored reveal once; directional captions when audible.",
+      "acceptance": "Attention goes to real stage/vent geometry.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "Suspect/Threat",
+      "director_state_requests": [
+        {
+          "when": "Gameplay confirms suspicious reveal",
+          "state": "Suspect",
+          "operation": "request"
+        },
+        {
+          "when": "Actual pursuit confirmed",
+          "state": "Chase",
+          "operation": "request"
+        }
+      ],
+      "audio_actions": [
+        "Consume reveal IDs; actual gameplay state decides escalation."
+      ]
+    },
+    {
+      "id": "AC034",
+      "floor": "L7",
+      "event": "Walk-off/sandwich walk",
+      "canonical_reference": "SCRIPT 7.3; L7_TXT_001–003",
+      "semantic_priority": 95,
+      "sound_brief": "Original runway groove; ordinary walk strips performance layer, leaving shoes and awkward space.",
+      "lifetime_save_accessibility_policy": "Essential Kareem text bypasses ambient-chat gate; count-in on restart; beat UI/calibration/assist.",
+      "acceptance": "Generic combat suppression never hides required sandwich instruction.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "Boss then authored silence",
+      "director_state_requests": [
+        {
+          "when": "Walk-off encounter confirmed",
+          "state": "Boss",
+          "operation": "request"
+        },
+        {
+          "when": "Authored ordinary-walk silence begins",
+          "state": "ProtectedStorySilence",
+          "operation": "request"
+        }
+      ],
+      "audio_actions": [
+        "Deliver required L7 texts despite combat filter.",
+        "Release silence override after normal-walk beat; re-evaluate phase."
+      ]
+    },
+    {
+      "id": "AC035",
+      "floor": "Lift7to8",
+      "event": "No signal/Concierge whisper",
+      "canonical_reference": "SCRIPT 7.5; E7_CON_001–003; JS_21; AD_007",
+      "semantic_priority": 100,
+      "sound_brief": "Static then silence; no muzak/ad or comedy release; minimal lift sound and close whisper.",
+      "lifetime_save_accessibility_policy": "Near-ear treatment has intelligible mono version; save ride and speech state.",
+      "acceptance": "No previous-floor score leaks in; JS Off retains story dialogue.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "ProtectedStorySilence",
+      "director_state_requests": [
+        {
+          "when": "Final-lift sequence begins",
+          "state": "ProtectedStorySilence",
+          "operation": "request"
+        }
+      ],
+      "audio_actions": [
+        "Play static then silence and whisper; no previous ad/music.",
+        "Release override only at final-floor scene handoff."
+      ]
+    },
+    {
+      "id": "AC036",
+      "floor": "L8",
+      "event": "Camera reveal/fight",
+      "canonical_reference": "SCRIPT 8.1–8.2",
+      "semantic_priority": 95,
+      "sound_brief": "Clinic motif in glass/notification rhythm; attack charge distinct from routine UI.",
+      "lifetime_save_accessibility_policy": "Phase table owns score; captions and lens state, no music requirement.",
+      "acceptance": "Charge warning reads through full mix on small speakers.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "Boss",
+      "director_state_requests": [
+        {
+          "when": "Front Camera encounter confirmed",
+          "state": "Boss",
+          "operation": "request"
+        }
+      ],
+      "audio_actions": [
+        "Select phase cue; gameplay signals own attack warnings."
+      ]
+    },
+    {
+      "id": "AC037",
+      "floor": "L8",
+      "event": "Allied assists/Gum instruction",
+      "canonical_reference": "SCRIPT 8.2; L8_KAR_001–L8_GRAN_001",
+      "semantic_priority": 100,
+      "sound_brief": "One essential ally phrase and short material accent at a time; protect Gum line.",
+      "lifetime_save_accessibility_policy": "Ordered queue saves completed assists; no ten-voice ensemble.",
+      "acceptance": "Gum instruction cannot be culled by comic bark or music.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "Boss ducked",
+      "director_state_requests": [],
+      "audio_actions": [
+        "Queue one essential ally line at a time; duck score without changing boss owner."
+      ]
+    },
+    {
+      "id": "AC038",
+      "floor": "L8",
+      "event": "Worst-angle shutter",
+      "canonical_reference": "SCRIPT JS_22; L8_CON_013",
+      "semantic_priority": 100,
+      "sound_brief": "Original bounded shutter; source full-volume wording becomes authored headroom, not hardware maximum.",
+      "lifetime_save_accessibility_policy": "Single event; Reduced/Off/fade preserve mechanic and UI; no duplicate rating penalty.",
+      "acceptance": "No clipping in maximum overlap; Off retains essential speech.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "Boss break",
+      "director_state_requests": [],
+      "audio_actions": [
+        "Play one bounded shutter accent and accessibility variant; retain phase owner."
+      ]
+    },
+    {
+      "id": "AC039",
+      "floor": "L8",
+      "event": "Gum/rear-camera/softening",
+      "canonical_reference": "SCRIPT 8.2; L8_CON_008–012",
+      "semantic_priority": 100,
+      "sound_brief": "Gum thud, ring power-down and motor reversal; final quiet words; warm motif only after reveal.",
+      "lifetime_save_accessibility_policy": "Persist Gum/rear-camera state; end battle sources; soft dialogue remains readable.",
+      "acceptance": "No giant stinger covers the last lines.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "Protected then Recovery",
+      "director_state_requests": [
+        {
+          "when": "Rear-camera resolution begins",
+          "state": "ProtectedStorySilence",
+          "operation": "request"
+        },
+        {
+          "when": "Final speech ends and battle owner cleared",
+          "state": "Explore",
+          "operation": "request"
+        }
+      ],
+      "audio_actions": [
+        "Stop combat sources; protect soft final lines; release override after outside reveal."
+      ]
+    },
+    {
+      "id": "AC040",
+      "floor": "Endings",
+      "event": "Ending family/coda",
+      "canonical_reference": "SCRIPT END_*;post-credits",
+      "semantic_priority": 90,
+      "sound_brief": "Original shared motif arrangements: Ascend flourish yields to ordinary street; Fine stays warm; haircut coda.",
+      "lifetime_save_accessibility_policy": "Gameplay selects ending; credits include exact source notices.",
+      "acceptance": "Touch Grass secret ending and ultimate are distinct audio/state entries.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "Ending",
+      "director_state_requests": [
+        {
+          "when": "Ending selected; all encounter owners cleared",
+          "state": "Explore",
+          "operation": "request"
+        }
+      ],
+      "audio_actions": [
+        "Use authored ending cue variant inside Explore; disable random exploration selection for ending scene."
+      ]
+    },
+    {
+      "id": "AC041",
+      "floor": "L1–L7",
+      "event": "Elevator ads/gaps",
+      "canonical_reference": "SCRIPT E1–E6; AD_001–006",
+      "semantic_priority": 60,
+      "sound_brief": "Short original muzak bumper; one ad at a time, mechanism and silence between.",
+      "lifetime_save_accessibility_policy": "Save ride/ad IDs; never fill final lift with leftover ad.",
+      "acceptance": "Audio does not prolong elevator travel to finish optional content.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "DiegeticOnly",
+      "director_state_requests": [
+        {
+          "when": "Ordinary elevator begins; release area Explore request",
+          "state": "DiegeticOnly",
+          "operation": "request"
+        }
+      ],
+      "audio_actions": [
+        "Replace the area background request with DiegeticOnly; restore the next area background request at exit.",
+        "Play one diegetic ad and gaps; prevent final-lift leakage."
+      ]
+    },
+    {
+      "id": "AC042",
+      "floor": "Optional",
+      "event": "Chico sighting",
+      "canonical_reference": "CHARACTERS chico_lackjawski;SCRIPT sightings",
+      "semantic_priority": 35,
+      "sound_brief": "Restrained original airy chord, never a copied signature or celebrity voice.",
+      "lifetime_save_accessibility_policy": "One valid sighting; skip under essential scene ownership.",
+      "acceptance": "Rare cue cannot mask warning or emotional dialogue.",
+      "status": "Proposed implementation of existing fiction",
+      "music_direction": "Short accent",
+      "director_state_requests": [],
+      "audio_actions": [
+        "Play optional local accent only if mix has room; no director-state change."
+      ]
+    }
+  ],
+  "contract": "music_direction is editorial prose. director_state_requests contains only the eight defined states, conditional/sequential rather than simultaneous. An empty list preserves the active state. audio_actions separately describes one-shots, ducking, tokens and owner cleanup. DiegeticOnly replaces the area Explore request. These are design records, not a directly importable Unreal Data Table."
+}

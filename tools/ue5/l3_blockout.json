@@ -1,0 +1,1310 @@
+{
+  "schema_version": 1,
+  "units": "metres",
+  "status": "proposal_unreal_unvalidated",
+  "notes": [
+    "Open-roof spatial study, not gameplay.",
+    "Doors are open; TargetPoint markers do not enforce progression.",
+    "Preview lights are uncalibrated. Do neutral-material exposure tests before grading.",
+    "Control/rescue low rails preserve sightlines; replace after tests.",
+    "Room area and route length do not establish runtime.",
+    "The cage proxy hangs above the furnace per SCRIPT 3.2. Safe landing/lowering remains unimplemented; rescue marker indicates a proposed landing position."
+  ],
+  "floors": [
+    {
+      "id": "arrival_airlock",
+      "center_xy_m": [
+        0,
+        -9
+      ],
+      "size_xy_m": [
+        8,
+        6
+      ],
+      "floor_z_m": 3
+    },
+    {
+      "id": "entry_overlook",
+      "center_xy_m": [
+        0,
+        -3
+      ],
+      "size_xy_m": [
+        8,
+        6
+      ],
+      "floor_z_m": 3
+    },
+    {
+      "id": "press_hall",
+      "center_xy_m": [
+        0,
+        9
+      ],
+      "size_xy_m": [
+        12,
+        18
+      ],
+      "floor_z_m": 0
+    },
+    {
+      "id": "control_booth",
+      "center_xy_m": [
+        10,
+        6
+      ],
+      "size_xy_m": [
+        8,
+        8
+      ],
+      "floor_z_m": 0
+    },
+    {
+      "id": "rescue_bay",
+      "center_xy_m": [
+        10,
+        14
+      ],
+      "size_xy_m": [
+        8,
+        8
+      ],
+      "floor_z_m": 0
+    },
+    {
+      "id": "service_return",
+      "center_xy_m": [
+        -9,
+        9
+      ],
+      "size_xy_m": [
+        6,
+        18
+      ],
+      "floor_z_m": 0
+    },
+    {
+      "id": "power_practice",
+      "center_xy_m": [
+        -7,
+        22
+      ],
+      "size_xy_m": [
+        10,
+        8
+      ],
+      "floor_z_m": 0
+    },
+    {
+      "id": "squad_arena",
+      "center_xy_m": [
+        6,
+        25
+      ],
+      "size_xy_m": [
+        16,
+        14
+      ],
+      "floor_z_m": 0
+    },
+    {
+      "id": "upper_catwalk",
+      "center_xy_m": [
+        6,
+        30.5
+      ],
+      "size_xy_m": [
+        16,
+        3
+      ],
+      "floor_z_m": 3
+    },
+    {
+      "id": "exit_airlock",
+      "center_xy_m": [
+        6,
+        35
+      ],
+      "size_xy_m": [
+        8,
+        6
+      ],
+      "floor_z_m": 3
+    }
+  ],
+  "walls": [
+    {
+      "id": "airlock_south",
+      "axis": "x",
+      "start_m": [
+        -4,
+        -12,
+        3
+      ],
+      "length_m": 8,
+      "height_m": 4,
+      "thickness_m": 0.2,
+      "openings": []
+    },
+    {
+      "id": "airlock_west",
+      "axis": "y",
+      "start_m": [
+        -4,
+        -12,
+        3
+      ],
+      "length_m": 6,
+      "height_m": 4,
+      "thickness_m": 0.2,
+      "openings": []
+    },
+    {
+      "id": "airlock_east",
+      "axis": "y",
+      "start_m": [
+        4,
+        -12,
+        3
+      ],
+      "length_m": 6,
+      "height_m": 4,
+      "thickness_m": 0.2,
+      "openings": []
+    },
+    {
+      "id": "overlook_door",
+      "axis": "x",
+      "start_m": [
+        -4,
+        -6,
+        3
+      ],
+      "length_m": 8,
+      "height_m": 4,
+      "thickness_m": 0.2,
+      "openings": [
+        {
+          "offset_m": 4,
+          "width_m": 2.4,
+          "height_m": 2.8
+        }
+      ]
+    },
+    {
+      "id": "overlook_west",
+      "axis": "y",
+      "start_m": [
+        -4,
+        -6,
+        3
+      ],
+      "length_m": 6,
+      "height_m": 4,
+      "thickness_m": 0.2,
+      "openings": []
+    },
+    {
+      "id": "overlook_east",
+      "axis": "y",
+      "start_m": [
+        4,
+        -6,
+        3
+      ],
+      "length_m": 6,
+      "height_m": 4,
+      "thickness_m": 0.2,
+      "openings": []
+    },
+    {
+      "id": "overlook_rail",
+      "axis": "x",
+      "start_m": [
+        -4,
+        0,
+        3
+      ],
+      "length_m": 8,
+      "height_m": 1.1,
+      "thickness_m": 0.2,
+      "openings": [
+        {
+          "offset_m": 4,
+          "width_m": 3.4,
+          "height_m": 1.1
+        }
+      ]
+    },
+    {
+      "id": "hall_south_west",
+      "axis": "x",
+      "start_m": [
+        -6,
+        0,
+        0
+      ],
+      "length_m": 2,
+      "height_m": 4.5,
+      "thickness_m": 0.2,
+      "openings": []
+    },
+    {
+      "id": "hall_south_east",
+      "axis": "x",
+      "start_m": [
+        4,
+        0,
+        0
+      ],
+      "length_m": 2,
+      "height_m": 4.5,
+      "thickness_m": 0.2,
+      "openings": []
+    },
+    {
+      "id": "hall_west",
+      "axis": "y",
+      "start_m": [
+        -6,
+        0,
+        0
+      ],
+      "length_m": 18,
+      "height_m": 4.5,
+      "thickness_m": 0.2,
+      "openings": [
+        {
+          "offset_m": 11,
+          "width_m": 3,
+          "height_m": 2.8
+        }
+      ]
+    },
+    {
+      "id": "hall_east_south",
+      "axis": "y",
+      "start_m": [
+        6,
+        0,
+        0
+      ],
+      "length_m": 2,
+      "height_m": 4.5,
+      "thickness_m": 0.2,
+      "openings": []
+    },
+    {
+      "id": "control_view_rail",
+      "axis": "y",
+      "start_m": [
+        6,
+        2,
+        0
+      ],
+      "length_m": 8,
+      "height_m": 1.1,
+      "thickness_m": 0.2,
+      "openings": [
+        {
+          "offset_m": 4,
+          "width_m": 3,
+          "height_m": 1.1
+        }
+      ]
+    },
+    {
+      "id": "rescue_view_rail",
+      "axis": "y",
+      "start_m": [
+        6,
+        10,
+        0
+      ],
+      "length_m": 8,
+      "height_m": 1.1,
+      "thickness_m": 0.2,
+      "openings": [
+        {
+          "offset_m": 4,
+          "width_m": 3,
+          "height_m": 1.1
+        }
+      ]
+    },
+    {
+      "id": "hall_north",
+      "axis": "x",
+      "start_m": [
+        -6,
+        18,
+        0
+      ],
+      "length_m": 12,
+      "height_m": 4.5,
+      "thickness_m": 0.2,
+      "openings": [
+        {
+          "offset_m": 8,
+          "width_m": 3,
+          "height_m": 2.8
+        }
+      ]
+    },
+    {
+      "id": "control_south",
+      "axis": "x",
+      "start_m": [
+        6,
+        2,
+        0
+      ],
+      "length_m": 8,
+      "height_m": 4.5,
+      "thickness_m": 0.2,
+      "openings": []
+    },
+    {
+      "id": "control_east",
+      "axis": "y",
+      "start_m": [
+        14,
+        2,
+        0
+      ],
+      "length_m": 8,
+      "height_m": 4.5,
+      "thickness_m": 0.2,
+      "openings": []
+    },
+    {
+      "id": "control_rescue_divider",
+      "axis": "x",
+      "start_m": [
+        6,
+        10,
+        0
+      ],
+      "length_m": 8,
+      "height_m": 1.1,
+      "thickness_m": 0.2,
+      "openings": [
+        {
+          "offset_m": 4,
+          "width_m": 3,
+          "height_m": 1.1
+        }
+      ]
+    },
+    {
+      "id": "rescue_east",
+      "axis": "y",
+      "start_m": [
+        14,
+        10,
+        0
+      ],
+      "length_m": 8,
+      "height_m": 7,
+      "thickness_m": 0.2,
+      "openings": []
+    },
+    {
+      "id": "rescue_north",
+      "axis": "x",
+      "start_m": [
+        6,
+        18,
+        0
+      ],
+      "length_m": 8,
+      "height_m": 7,
+      "thickness_m": 0.2,
+      "openings": [
+        {
+          "offset_m": 4,
+          "width_m": 3,
+          "height_m": 2.8
+        }
+      ]
+    },
+    {
+      "id": "service_west",
+      "axis": "y",
+      "start_m": [
+        -12,
+        0,
+        0
+      ],
+      "length_m": 18,
+      "height_m": 4.5,
+      "thickness_m": 0.2,
+      "openings": []
+    },
+    {
+      "id": "service_south",
+      "axis": "x",
+      "start_m": [
+        -12,
+        0,
+        0
+      ],
+      "length_m": 6,
+      "height_m": 4.5,
+      "thickness_m": 0.2,
+      "openings": []
+    },
+    {
+      "id": "service_practice_door",
+      "axis": "x",
+      "start_m": [
+        -12,
+        18,
+        0
+      ],
+      "length_m": 6,
+      "height_m": 4.5,
+      "thickness_m": 0.2,
+      "openings": [
+        {
+          "offset_m": 3,
+          "width_m": 3,
+          "height_m": 2.8
+        }
+      ]
+    },
+    {
+      "id": "practice_west",
+      "axis": "y",
+      "start_m": [
+        -12,
+        18,
+        0
+      ],
+      "length_m": 8,
+      "height_m": 4.5,
+      "thickness_m": 0.2,
+      "openings": []
+    },
+    {
+      "id": "practice_north",
+      "axis": "x",
+      "start_m": [
+        -12,
+        26,
+        0
+      ],
+      "length_m": 10,
+      "height_m": 4.5,
+      "thickness_m": 0.2,
+      "openings": []
+    },
+    {
+      "id": "practice_arena_door",
+      "axis": "y",
+      "start_m": [
+        -2,
+        18,
+        0
+      ],
+      "length_m": 8,
+      "height_m": 4.5,
+      "thickness_m": 0.2,
+      "openings": [
+        {
+          "offset_m": 4,
+          "width_m": 3,
+          "height_m": 2.8
+        }
+      ]
+    },
+    {
+      "id": "arena_west_north",
+      "axis": "y",
+      "start_m": [
+        -2,
+        26,
+        0
+      ],
+      "length_m": 6,
+      "height_m": 7,
+      "thickness_m": 0.2,
+      "openings": []
+    },
+    {
+      "id": "arena_north",
+      "axis": "x",
+      "start_m": [
+        -2,
+        32,
+        0
+      ],
+      "length_m": 16,
+      "height_m": 7,
+      "thickness_m": 0.2,
+      "openings": [
+        {
+          "offset_m": 8,
+          "width_m": 2.4,
+          "height_m": 2.8,
+          "bottom_m": 3
+        }
+      ]
+    },
+    {
+      "id": "arena_east",
+      "axis": "y",
+      "start_m": [
+        14,
+        18,
+        0
+      ],
+      "length_m": 14,
+      "height_m": 7,
+      "thickness_m": 0.2,
+      "openings": []
+    },
+    {
+      "id": "catwalk_front_rail",
+      "axis": "x",
+      "start_m": [
+        -2,
+        29,
+        3
+      ],
+      "length_m": 16,
+      "height_m": 1.1,
+      "thickness_m": 0.2,
+      "openings": [
+        {
+          "offset_m": 14,
+          "width_m": 3.4,
+          "height_m": 1.1
+        }
+      ]
+    },
+    {
+      "id": "exit_west",
+      "axis": "y",
+      "start_m": [
+        2,
+        32,
+        3
+      ],
+      "length_m": 6,
+      "height_m": 4,
+      "thickness_m": 0.2,
+      "openings": []
+    },
+    {
+      "id": "exit_east",
+      "axis": "y",
+      "start_m": [
+        10,
+        32,
+        3
+      ],
+      "length_m": 6,
+      "height_m": 4,
+      "thickness_m": 0.2,
+      "openings": []
+    },
+    {
+      "id": "exit_north",
+      "axis": "x",
+      "start_m": [
+        2,
+        38,
+        3
+      ],
+      "length_m": 8,
+      "height_m": 4,
+      "thickness_m": 0.2,
+      "openings": []
+    },
+    {
+      "id": "overlook_foundation",
+      "axis": "x",
+      "start_m": [
+        -4,
+        0,
+        0
+      ],
+      "length_m": 8,
+      "height_m": 3,
+      "thickness_m": 0.2,
+      "openings": []
+    }
+  ],
+  "stairs": [
+    {
+      "id": "entry_stairs",
+      "origin_m": [
+        0,
+        4.5,
+        0
+      ],
+      "rise_m": 3,
+      "width_m": 3,
+      "tread_m": 0.3,
+      "risers": 16,
+      "direction_y": -1
+    },
+    {
+      "id": "arena_stairs",
+      "origin_m": [
+        12,
+        24.5,
+        0
+      ],
+      "rise_m": 3,
+      "width_m": 3,
+      "tread_m": 0.3,
+      "risers": 16,
+      "direction_y": 1
+    }
+  ],
+  "props": [
+    {
+      "id": "furnace_proxy",
+      "location_m": [
+        12,
+        16,
+        1.2
+      ],
+      "size_m": [
+        2.8,
+        2,
+        2.4
+      ]
+    },
+    {
+      "id": "control_console_proxy",
+      "location_m": [
+        12,
+        6,
+        0.65
+      ],
+      "size_m": [
+        1.5,
+        1,
+        0.9
+      ]
+    },
+    {
+      "id": "cage_post_85_125",
+      "location_m": [
+        10.5,
+        14.5,
+        4.9
+      ],
+      "size_m": [
+        0.18,
+        0.18,
+        3
+      ]
+    },
+    {
+      "id": "cage_post_85_155",
+      "location_m": [
+        10.5,
+        17.5,
+        4.9
+      ],
+      "size_m": [
+        0.18,
+        0.18,
+        3
+      ]
+    },
+    {
+      "id": "cage_post_115_125",
+      "location_m": [
+        13.5,
+        14.5,
+        4.9
+      ],
+      "size_m": [
+        0.18,
+        0.18,
+        3
+      ]
+    },
+    {
+      "id": "cage_post_115_155",
+      "location_m": [
+        13.5,
+        17.5,
+        4.9
+      ],
+      "size_m": [
+        0.18,
+        0.18,
+        3
+      ]
+    },
+    {
+      "id": "cage_top_proxy",
+      "location_m": [
+        12,
+        16,
+        6.5
+      ],
+      "size_m": [
+        3.2,
+        3.2,
+        0.2
+      ]
+    },
+    {
+      "id": "press_post_west",
+      "location_m": [
+        -2,
+        10,
+        1.8
+      ],
+      "size_m": [
+        0.5,
+        2,
+        3.6
+      ]
+    },
+    {
+      "id": "press_post_east",
+      "location_m": [
+        2,
+        10,
+        1.8
+      ],
+      "size_m": [
+        0.5,
+        2,
+        3.6
+      ]
+    },
+    {
+      "id": "press_ram_proxy",
+      "location_m": [
+        0,
+        10,
+        3.7
+      ],
+      "size_m": [
+        4.6,
+        2.2,
+        0.5
+      ]
+    },
+    {
+      "id": "press_refuge_proxy",
+      "location_m": [
+        -3.8,
+        7,
+        0.6
+      ],
+      "size_m": [
+        1.6,
+        1.5,
+        1.2
+      ]
+    },
+    {
+      "id": "arena_cover_west",
+      "location_m": [
+        1,
+        24,
+        0.65
+      ],
+      "size_m": [
+        2,
+        1.3,
+        1.3
+      ]
+    },
+    {
+      "id": "arena_cover_east",
+      "location_m": [
+        7,
+        26,
+        0.65
+      ],
+      "size_m": [
+        2,
+        1.3,
+        1.3
+      ]
+    },
+    {
+      "id": "practice_target_proxy",
+      "location_m": [
+        -8,
+        24,
+        1.2
+      ],
+      "size_m": [
+        1,
+        1,
+        2.4
+      ]
+    }
+  ],
+  "markers": [
+    {
+      "id": "vista_check",
+      "location_m": [
+        2,
+        -2,
+        4.6
+      ],
+      "note": "Verify cage, furnace and lower route visibility at eye level; no camera is forced."
+    },
+    {
+      "id": "press_warning",
+      "location_m": [
+        0,
+        7,
+        0.1
+      ],
+      "note": "Future stable audiovisual warning before danger zone."
+    },
+    {
+      "id": "press_hazard",
+      "location_m": [
+        0,
+        10,
+        0.1
+      ],
+      "note": "Future trap; prototype ram is static and harmless."
+    },
+    {
+      "id": "control_interact",
+      "location_m": [
+        11,
+        6,
+        0.1
+      ],
+      "note": "Future single-use press shutdown and cage-release contract."
+    },
+    {
+      "id": "clavicoolar_rescue",
+      "location_m": [
+        9,
+        13,
+        0.1
+      ],
+      "note": "Future safe landing/rescue and persistent gift. Cage starts above furnace as in SCRIPT 3.2; no lowering animation or NPC is built."
+    },
+    {
+      "id": "return_shortcut",
+      "location_m": [
+        -6,
+        11,
+        0.1
+      ],
+      "note": "Future return route connects toward first press landmark."
+    },
+    {
+      "id": "bone_smash_practice",
+      "location_m": [
+        -8,
+        21,
+        0.1
+      ],
+      "note": "Future safe rehearsal; headshot damage only, 20 seconds."
+    },
+    {
+      "id": "squad_gate",
+      "location_m": [
+        -2,
+        22,
+        0.1
+      ],
+      "note": "Future gate remains open in this study."
+    },
+    {
+      "id": "headhunter_1",
+      "location_m": [
+        0,
+        30.5,
+        3.1
+      ],
+      "note": "Future staged sniper station; no AI spawned."
+    },
+    {
+      "id": "headhunter_2",
+      "location_m": [
+        4,
+        30.5,
+        3.1
+      ],
+      "note": "Future staged sniper station; no AI spawned."
+    },
+    {
+      "id": "headhunter_3",
+      "location_m": [
+        8,
+        30.5,
+        3.1
+      ],
+      "note": "Future staged sniper station; no AI spawned."
+    },
+    {
+      "id": "headhunter_4",
+      "location_m": [
+        12,
+        30.5,
+        3.1
+      ],
+      "note": "Future staged sniper station; no AI spawned."
+    },
+    {
+      "id": "exit_beacon",
+      "location_m": [
+        6,
+        31.7,
+        6.2
+      ],
+      "note": "Future arena-facing visual beacon above raised exit. Data-level ray check only; needs a sign/light mesh and in-engine visibility test. Chapter trigger belongs inside the airlock."
+    },
+    {
+      "id": "js_07_placeholder",
+      "location_m": [
+        -3,
+        6,
+        0.1
+      ],
+      "note": "Scare marker only; resolve exact trigger against adopted SCRIPT and JUMPSCARES."
+    },
+    {
+      "id": "js_08_placeholder",
+      "location_m": [
+        10,
+        12,
+        0.1
+      ],
+      "note": "Scare marker only; not an approved trigger revision."
+    },
+    {
+      "id": "js_09_placeholder",
+      "location_m": [
+        4,
+        21,
+        0.1
+      ],
+      "note": "Direct warning must survive low reflection settings; exact trigger remains authored."
+    }
+  ],
+  "lights": [
+    {
+      "id": "entry_preview",
+      "location_m": [
+        0,
+        -4,
+        6
+      ],
+      "linear_color": [
+        0.08,
+        1,
+        0.24
+      ],
+      "lumens": 1600,
+      "radius_m": 8
+    },
+    {
+      "id": "press_preview",
+      "location_m": [
+        0,
+        7,
+        4
+      ],
+      "linear_color": [
+        1,
+        0.75,
+        0.48
+      ],
+      "lumens": 1900,
+      "radius_m": 8
+    },
+    {
+      "id": "furnace_preview",
+      "location_m": [
+        11,
+        15,
+        3.6
+      ],
+      "linear_color": [
+        1,
+        0.22,
+        0.035
+      ],
+      "lumens": 2200,
+      "radius_m": 9
+    },
+    {
+      "id": "service_preview",
+      "location_m": [
+        -9,
+        10,
+        3.4
+      ],
+      "linear_color": [
+        0.08,
+        1,
+        0.24
+      ],
+      "lumens": 1600,
+      "radius_m": 8
+    },
+    {
+      "id": "practice_preview",
+      "location_m": [
+        -7,
+        22,
+        3.5
+      ],
+      "linear_color": [
+        0.65,
+        0.85,
+        0.7
+      ],
+      "lumens": 1500,
+      "radius_m": 8
+    },
+    {
+      "id": "arena_preview",
+      "location_m": [
+        5,
+        25,
+        5
+      ],
+      "linear_color": [
+        0.7,
+        0.8,
+        1
+      ],
+      "lumens": 2600,
+      "radius_m": 12
+    },
+    {
+      "id": "exit_preview",
+      "location_m": [
+        6,
+        31.5,
+        6.3
+      ],
+      "linear_color": [
+        0.08,
+        1,
+        0.24
+      ],
+      "lumens": 1400,
+      "radius_m": 8
+    }
+  ],
+  "player_start": {
+    "location_m": [
+      0,
+      -10,
+      4
+    ],
+    "yaw_degrees": 90
+  },
+  "diagram_routes": [
+    {
+      "id": "first_route",
+      "color": "#72dce8",
+      "points_xy_m": [
+        [
+          0,
+          -10
+        ],
+        [
+          0,
+          -3
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          -0.8,
+          10
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          4,
+          14
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          10,
+          14
+        ]
+      ]
+    },
+    {
+      "id": "return_route",
+      "color": "#f3cd72",
+      "points_xy_m": [
+        [
+          10,
+          14
+        ],
+        [
+          4,
+          14
+        ],
+        [
+          4,
+          11.8
+        ],
+        [
+          -9,
+          11.8
+        ],
+        [
+          -9,
+          22
+        ],
+        [
+          -5,
+          22
+        ],
+        [
+          2,
+          22
+        ],
+        [
+          5,
+          24
+        ],
+        [
+          10,
+          24
+        ],
+        [
+          12,
+          24.5
+        ],
+        [
+          12,
+          30.5
+        ],
+        [
+          6,
+          30.5
+        ],
+        [
+          6,
+          35
+        ]
+      ]
+    }
+  ],
+  "diagram_labels": [
+    {
+      "key": "A",
+      "title": "Arrival airlock",
+      "detail": "Floor +3 m; keep the view ahead simple.",
+      "at_xy_m": [
+        0,
+        -9
+      ]
+    },
+    {
+      "key": "B",
+      "title": "Entry overlook",
+      "detail": "Frame cage, furnace, press and first refuge.",
+      "at_xy_m": [
+        0,
+        -3
+      ]
+    },
+    {
+      "key": "C",
+      "title": "Press hall",
+      "detail": "Observe a warning, cross, then reach control.",
+      "at_xy_m": [
+        0,
+        7
+      ]
+    },
+    {
+      "key": "D",
+      "title": "Control booth",
+      "detail": "Low proxy rails preserve the entry sightline.",
+      "at_xy_m": [
+        10,
+        6
+      ]
+    },
+    {
+      "key": "E",
+      "title": "Rescue bay",
+      "detail": "Cage hangs above furnace; landing is a future state.",
+      "at_xy_m": [
+        9,
+        13
+      ]
+    },
+    {
+      "key": "F",
+      "title": "Service return",
+      "detail": "Recognizable return to the press landmark.",
+      "at_xy_m": [
+        -9,
+        10
+      ]
+    },
+    {
+      "key": "G",
+      "title": "Power practice",
+      "detail": "Safe rehearsal before an exposed arena.",
+      "at_xy_m": [
+        -7,
+        22
+      ]
+    },
+    {
+      "key": "H",
+      "title": "Squad arena",
+      "detail": "Two cover proxies; climb east stair.",
+      "at_xy_m": [
+        5,
+        23
+      ]
+    },
+    {
+      "key": "I",
+      "title": "Upper catwalk",
+      "detail": "Floor +3 m; four staged opponent markers.",
+      "at_xy_m": [
+        5,
+        30.5
+      ]
+    },
+    {
+      "key": "J",
+      "title": "Exit airlock",
+      "detail": "Future cue above arena-facing doorway; test in UE.",
+      "at_xy_m": [
+        6,
+        35
+      ]
+    }
+  ]
+}

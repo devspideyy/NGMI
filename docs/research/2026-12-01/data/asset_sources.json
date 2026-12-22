@@ -1,0 +1,280 @@
+{
+  "checked_at": "2026-12-01",
+  "scope": "Incremental asset research; 16 new proposals A50-A65. No asset downloads, purchases or Unreal imports in this pass.",
+  "repository_authority": {
+    "commit": "16b37cb74df664ba6950c3f612684579785674ca",
+    "branch": "devspideyy/prop-pack",
+    "urls": [
+      "https://github.com/devspideyy/NGMI/blob/16b37cb74df664ba6950c3f612684579785674ca/docs/ASSETS.md",
+      "https://github.com/devspideyy/NGMI/blob/16b37cb74df664ba6950c3f612684579785674ca/docs/ART_DIRECTION.md",
+      "https://github.com/devspideyy/NGMI/blob/16b37cb74df664ba6950c3f612684579785674ca/docs/LEVELS.md",
+      "https://github.com/devspideyy/NGMI/blob/16b37cb74df664ba6950c3f612684579785674ca/art/props/PROP_LIST.csv"
+    ],
+    "evidence": "Fresh text review of source documents and 79-row manifest; no new geometry or contact-sheet visual inspection this pass. The prior research separately documents Headgear and five parsed GLBs."
+  },
+  "license_catalog": {
+    "FAB_CONFIRM": {
+      "label": "Exact acquisition license unconfirmed",
+      "evidence_urls": [
+        "https://www.fab.com/eula"
+      ],
+      "evidence": "The retrieved candidate listings display an empty License terms field. Fab's Standard License summary is a framework only, not proof of the selected entitlement for each item.",
+      "next_action": "Capture the selected license, tier, acquisition date and receipt before importing binary assets."
+    },
+    "PH_CC0": {
+      "label": "CC0 asset license verified",
+      "evidence_urls": [
+        "https://polyhaven.com/license"
+      ],
+      "evidence": "Poly Haven licenses its HDRIs, textures and 3D models under CC0. Website example renders, user renders, logos and other site content are excluded.",
+      "next_action": "Use the actual asset download, including an explicitly offered tonemapped JPG, and retain source/creator/date metadata."
+    },
+    "CGT_RF_NO_AI": {
+      "label": "Royalty Free License (no AI) shown on item",
+      "evidence_urls": [
+        "https://www.cgtrader.com/free-3d-models/textures/decal/leaks-and-decals",
+        "https://www.cgtrader.com/pages/terms-and-conditions",
+        "https://help.cgtrader.com/hc/en-us/articles/360015124437-Royalty-Free-License"
+      ],
+      "evidence": "Item explicitly permits personal/commercial use. Current CGTrader terms apply incorporated-product restrictions; the No AI variation excludes machine-learning/neural-network training use.",
+      "next_action": "Retain the downloaded item's license record and distribute only within the permitted incorporated game, not as standalone source textures."
+    },
+    "MCO_HOLD": {
+      "label": "Vendor license clarification required for planned team use",
+      "evidence_urls": [
+        "https://mocaponline.com/pages/standard-license",
+        "https://mocaponline.com/pages/licensing",
+        "https://faq.mocaponline.com/en/articles/14068214-licensing-faq-what-can-i-use-these-animations-for"
+      ],
+      "evidence": "Vendor pages differ: the overview says unlimited projects, the FAQ says one project per license, and the full terms mention a single computer. They also state user/revenue thresholds and separate permission for AI applications.",
+      "next_action": "Resolve the license scope for two collaborators and one game before any purchase. Do not infer rights from the low sticker price."
+    },
+    "EPIC_SAMPLE_CONFIRM": {
+      "label": "Official sample reuse guidance; exact acquired terms to capture",
+      "evidence_urls": [
+        "https://www.fab.com/listings/4d251261-d98c-48e2-baee-8f4e47c67091",
+        "https://dev.epicgames.com/documentation/unreal-engine/content-examples-sample-project-for-unreal-engine?lang=en-US"
+      ],
+      "evidence": "Epic documentation permits use of examples in one's own levels. The opened Fab listing does not expose the exact License terms value. This is not a CC0 claim.",
+      "next_action": "Keep the acquired sample license and compatible engine version; initially use it as a separate learning project."
+    }
+  },
+  "candidate_sources": [
+    {
+      "id": "A50",
+      "title": "Modular Industrial Hall Shell",
+      "vendor": "Spec3D",
+      "url": "https://www.fab.com/listings/c27be6db-e2bf-4c18-85f8-c5351d9a9589",
+      "checked_at": "2026-12-01",
+      "authority": "Primary publisher or item creator listing",
+      "evidence_scope": "Listed contents, formats, displayed price and exposed license label; not independent performance/quality proof."
+    },
+    {
+      "id": "A51",
+      "title": "Old Factory Modular",
+      "vendor": "32cm",
+      "url": "https://www.fab.com/listings/638bb326-a7ac-487b-b8e6-3769ca60dfed",
+      "checked_at": "2026-12-01",
+      "authority": "Primary publisher or item creator listing",
+      "evidence_scope": "Listed contents, formats, displayed price and exposed license label; not independent performance/quality proof."
+    },
+    {
+      "id": "A52",
+      "title": "Hospital Modular Architecture",
+      "vendor": "Gerard Estalella",
+      "url": "https://www.fab.com/listings/95e9454f-cbc4-44b1-b39f-b3b1bf456d4e",
+      "checked_at": "2026-12-01",
+      "authority": "Primary publisher or item creator listing",
+      "evidence_scope": "Listed contents, formats, displayed price and exposed license label; not independent performance/quality proof."
+    },
+    {
+      "id": "A53",
+      "title": "European Black Alder",
+      "vendor": "Quixel Megascans",
+      "url": "https://www.fab.com/listings/9de7ce19-5813-42d2-a5f0-5e6447006f72",
+      "checked_at": "2026-12-01",
+      "authority": "Primary publisher or item creator listing",
+      "evidence_scope": "Listed contents, formats, displayed price and exposed license label; not independent performance/quality proof."
+    },
+    {
+      "id": "A54",
+      "title": "Root Cluster 02",
+      "vendor": "Poly Haven / Jenelle van Heerden",
+      "url": "https://polyhaven.com/a/root_cluster_02",
+      "checked_at": "2026-12-01",
+      "authority": "Primary publisher or item creator listing",
+      "evidence_scope": "Listed contents, formats, displayed price and exposed license label; not independent performance/quality proof."
+    },
+    {
+      "id": "A55",
+      "title": "Leaves Forest Ground",
+      "vendor": "Poly Haven / Dario Barresi and Dimitrios Savva",
+      "url": "https://polyhaven.com/a/leaves_forest_ground",
+      "checked_at": "2026-12-01",
+      "authority": "Primary publisher or item creator listing",
+      "evidence_scope": "Listed contents, formats, displayed price and exposed license label; not independent performance/quality proof."
+    },
+    {
+      "id": "A56",
+      "title": "Leaks and Decals",
+      "vendor": "matidfk / CGTrader",
+      "url": "https://www.cgtrader.com/free-3d-models/textures/decal/leaks-and-decals",
+      "checked_at": "2026-12-01",
+      "authority": "Primary publisher or item creator listing",
+      "evidence_scope": "Listed contents, formats, displayed price and exposed license label; not independent performance/quality proof."
+    },
+    {
+      "id": "A57",
+      "title": "IES Light Profile Pack",
+      "vendor": "Construct Games",
+      "url": "https://www.fab.com/listings/e0131df5-6fcd-42f4-86db-b406a3b4127d",
+      "checked_at": "2026-12-01",
+      "authority": "Primary publisher or item creator listing",
+      "evidence_scope": "Listed contents, formats, displayed price and exposed license label; not independent performance/quality proof."
+    },
+    {
+      "id": "A58",
+      "title": "Horror Animation Pack",
+      "vendor": "conusyntax",
+      "url": "https://www.fab.com/listings/1de64ab3-29a6-4412-9543-b15bea666cf9",
+      "checked_at": "2026-12-01",
+      "authority": "Primary publisher or item creator listing",
+      "evidence_scope": "Listed contents, formats, displayed price and exposed license label; not independent performance/quality proof."
+    },
+    {
+      "id": "A59",
+      "title": "Zombie Starter",
+      "vendor": "MoCap Online / Motus Digital",
+      "url": "https://mocaponline.com/collections/game-animations/products/zombie",
+      "checked_at": "2026-12-01",
+      "authority": "Primary publisher or item creator listing",
+      "evidence_scope": "Listed contents, formats, displayed price and exposed license label; not independent performance/quality proof."
+    },
+    {
+      "id": "A60",
+      "title": "Patient",
+      "vendor": "Dary Palasky",
+      "url": "https://www.fab.com/listings/8072b37d-e29c-485f-92e9-20188abb5deb",
+      "checked_at": "2026-12-01",
+      "authority": "Primary publisher or item creator listing",
+      "evidence_scope": "Listed contents, formats, displayed price and exposed license label; not independent performance/quality proof."
+    },
+    {
+      "id": "A61",
+      "title": "Industrial Pipe & Valve 01",
+      "vendor": "Poly Haven / Philip Modin",
+      "url": "https://polyhaven.com/a/industrial_pipe_and_valve_01",
+      "checked_at": "2026-12-01",
+      "authority": "Primary publisher or item creator listing",
+      "evidence_scope": "Listed contents, formats, displayed price and exposed license label; not independent performance/quality proof."
+    },
+    {
+      "id": "A62",
+      "title": "Qwantani Night (Pure Sky)",
+      "vendor": "Poly Haven / Greg Zaal and Jarod Guest",
+      "url": "https://polyhaven.com/a/qwantani_night_puresky",
+      "checked_at": "2026-12-01",
+      "authority": "Primary publisher or item creator listing",
+      "evidence_scope": "Listed contents, formats, displayed price and exposed license label; not independent performance/quality proof."
+    },
+    {
+      "id": "A63",
+      "title": "Derelict Corridor Megascans Sample",
+      "vendor": "Quixel Megascans",
+      "url": "https://www.fab.com/listings/d825ff9c-77da-45a4-9619-c989e6dfdda6",
+      "checked_at": "2026-12-01",
+      "authority": "Primary publisher or item creator listing",
+      "evidence_scope": "Listed contents, formats, displayed price and exposed license label; not independent performance/quality proof."
+    },
+    {
+      "id": "A64",
+      "title": "Content Examples",
+      "vendor": "Epic Games",
+      "url": "https://www.fab.com/listings/4d251261-d98c-48e2-baee-8f4e47c67091",
+      "checked_at": "2026-12-01",
+      "authority": "Primary publisher or item creator listing",
+      "evidence_scope": "Listed contents, formats, displayed price and exposed license label; not independent performance/quality proof."
+    },
+    {
+      "id": "A65",
+      "title": "Industrial Wall Lamp",
+      "vendor": "Poly Haven / Kuutti Siitonen",
+      "url": "https://polyhaven.com/a/industrial_wall_lamp",
+      "checked_at": "2026-12-01",
+      "authority": "Primary publisher or item creator listing",
+      "evidence_scope": "Listed contents, formats, displayed price and exposed license label; not independent performance/quality proof."
+    }
+  ],
+  "technical_sources": [
+    {
+      "key": "EPIC_IES",
+      "title": "IES Light Profiles",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/using-ies-light-profiles-in-unreal-engine?lang=en-US",
+      "scope": "Light distribution, compatible light types and profile intensity behavior.",
+      "checked_at": "2026-12-01",
+      "authority": "Primary publisher documentation",
+      "version_note": "Default documentation can describe a newer UE release than NGMI's selected baseline; use that baseline's version selector."
+    },
+    {
+      "key": "EPIC_IK",
+      "title": "IK Rig Retargeting",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/ik-rig-animation-retargeting-in-unreal-engine",
+      "scope": "Requires skeletal meshes and source/target rigs/chains; does not turn a static mesh into a rig.",
+      "checked_at": "2026-12-01",
+      "authority": "Primary publisher documentation",
+      "version_note": "Default documentation can describe a newer UE release than NGMI's selected baseline; use that baseline's version selector."
+    },
+    {
+      "key": "EPIC_DECALS",
+      "title": "Decal Materials",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/decal-materials-in-unreal-engine",
+      "scope": "Decal materials/actors, receiving surfaces and projection bounds.",
+      "checked_at": "2026-12-01",
+      "authority": "Primary publisher documentation",
+      "version_note": "Default documentation can describe a newer UE release than NGMI's selected baseline; use that baseline's version selector."
+    },
+    {
+      "key": "EPIC_EXAMPLES",
+      "title": "Content Examples",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/content-examples-sample-project-for-unreal-engine?lang=en-US",
+      "scope": "Focused sample maps, compatible-engine requirement and example reuse guidance.",
+      "checked_at": "2026-12-01",
+      "authority": "Primary publisher documentation",
+      "version_note": "Default documentation can describe a newer UE release than NGMI's selected baseline; use that baseline's version selector."
+    }
+  ],
+  "rejected_or_deferred_leads": [
+    {
+      "name": "Modular 3D hospital environment",
+      "publisher": "Madd Game Art",
+      "url": "https://www.fab.com/listings/7e1574fd-1d28-4c6f-a612-c889c09078ef",
+      "checked_at": "2026-12-01",
+      "decision": "Excluded from new candidates",
+      "reason": "Already explicitly skipped in source ASSETS.md. Its free price does not override the project's existing art decision."
+    },
+    {
+      "name": "Cursed Horror Gardener",
+      "publisher": "Samson Ait meddour",
+      "url": "https://www.fab.com/listings/e265ec55-7af2-4015-bbda-3f2d738a070b",
+      "checked_at": "2026-12-01",
+      "decision": "Not shortlisted",
+      "reason": "Adds an unplanned monster identity. The creator describes GLB-only source, 18 skeletal clips, no AI/navigation/gameplay, and possible clipping/deformation; not a lower-risk route to the existing cast."
+    },
+    {
+      "name": "Rogland Clear Night",
+      "publisher": "Poly Haven",
+      "url": "https://polyhaven.com/a/rogland_clear_night",
+      "checked_at": "2026-12-01",
+      "decision": "Not shortlisted",
+      "reason": "The full panorama includes arid terrain. A62 supplies a sky-only source without committing the clinic to that landscape."
+    },
+    {
+      "name": "Additional fluorescent fixture collections",
+      "publisher": "Poly Haven",
+      "url": "https://polyhaven.com/a/caged_hanging_light",
+      "checked_at": "2026-12-01",
+      "decision": "Deferred",
+      "reason": "Existing SM_FluorescentLight already fills the main ceiling-fixture role. A65 is limited to a distinct service-wall silhouette, not a general light-pack replacement."
+    }
+  ]
+}

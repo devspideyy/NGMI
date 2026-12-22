@@ -1,0 +1,586 @@
+{
+  "schema_version": 1,
+  "research_date": "2026-12-01",
+  "kind": "proposed_floor_art_briefs",
+  "source_commit": "16b37cb74df664ba6950c3f612684579785674ca",
+  "implementation_status": "No Unreal project, imports, runtime behavior, playtests or performance results are established by this file.",
+  "campaign_budget": {
+    "arrival_minutes": 8,
+    "floor_minutes": 161,
+    "elevator_minutes": 7,
+    "ending_minutes": 4,
+    "total_minutes": 180,
+    "measurement_status": "Design target only; unchanged from 2026-11-27 proposal."
+  },
+  "shared_clinic_green": {
+    "srgb": "#46FF86",
+    "meaning": "Clinic ownership/observation; never safety by colour alone."
+  },
+  "unchanged_power_constraint": "Before Form: six seconds invisible, cannot attack; no body scale or capsule shrink.",
+  "floors": [
+    {
+      "floor_id": "L1",
+      "name": "Waiting Room",
+      "campaign_minutes": 17,
+      "accent": {
+        "name": "Dirty fluorescent white",
+        "illustrative_srgb": "#D6D2B8",
+        "note": "Illustrative display swatch; not a calibrated light value."
+      },
+      "fear_theme_proposal": "Waiting to be judged",
+      "materials": [
+        "worn vinyl",
+        "pale tile",
+        "painted wall panels",
+        "paper"
+      ],
+      "landmark": "Reception desk with visible ticket system and locked elevator",
+      "navigation": [
+        "Show desk and future exit together.",
+        "Bell must be identifiable before the Brenda encounter.",
+        "Keep optional reading outside active danger."
+      ],
+      "sensory_handoff": [
+        "fluorescent hum",
+        "slowed muzak",
+        "dry tile squeaks"
+      ],
+      "story_trace": "Discarded tickets all show 5; polished machine slot implies repeated attempts.",
+      "existing_prop_ids": [
+        "SM_ReceptionDesk",
+        "SM_TicketMachine",
+        "SM_NowServingDisplay",
+        "SM_WaitingChairs",
+        "SM_SinkStation",
+        "SM_DeskBell",
+        "SM_RingLight",
+        "SM_FluorescentLight"
+      ],
+      "existing_events": [
+        "JS_01 chair turn",
+        "JS_02 mirror",
+        "JS_03 Brenda"
+      ],
+      "lighting_recipe": [
+        "Dirty-white practicals establish faces and useful actions.",
+        "Green marks institutional ownership.",
+        "Stable full-circle pool distinguishes restorative ring lights."
+      ],
+      "comedy_rule": "Allow Brenda's short reply to land before unrelated PA or optional sign reads.",
+      "new_minimum_art": [
+        "shared clinic sign template",
+        "editable before/after ad using fictional portrait"
+      ],
+      "acceptance": [
+        "Desk, ticket and lift are recognizable from entrance.",
+        "Safe ring light reads without colour.",
+        "Bell survives reduced bloom and low settings."
+      ],
+      "status": "proposal_not_built",
+      "source_ids": [
+        "R_ART",
+        "R_LEVELS",
+        "R_SCRIPT",
+        "R_DETAILS",
+        "R_PROPS"
+      ]
+    },
+    {
+      "floor_id": "L2",
+      "name": "Mewing Catacombs",
+      "campaign_minutes": 21,
+      "accent": {
+        "name": "Teal",
+        "illustrative_srgb": "#3D9897",
+        "note": "Illustrative display swatch; not a calibrated light value."
+      },
+      "fear_theme_proposal": "Loss of bodily control",
+      "materials": [
+        "wet brick",
+        "dry service concrete",
+        "specimen glass",
+        "rubber bands"
+      ],
+      "landmark": "Expander shelf and rack with an empty Headgear hook",
+      "navigation": [
+        "Keep a continuous dry route beside water.",
+        "Use repeated pipe/arch landmarks to orient the service loop.",
+        "Steam-vent state must have a visible cue."
+      ],
+      "sensory_handoff": [
+        "water drips",
+        "elastic tension",
+        "quarter-turn clicks",
+        "localized breathing"
+      ],
+      "story_trace": "Clean empty hook and strained band imply the missing Headgear; the existing encounter supplies the payoff.",
+      "existing_prop_ids": [
+        "SM_SpecimenJar",
+        "SM_PalateExpander",
+        "SM_ExpanderKey",
+        "SM_HeadgearRack",
+        "SM_ExpanderSpider",
+        "SM_Pipe_Valve",
+        "SM_MouthTape",
+        "SM_Scissors"
+      ],
+      "existing_events": [
+        "JS_04 Expander Wall",
+        "JS_05 Headgear",
+        "JS_06 encouragement"
+      ],
+      "lighting_recipe": [
+        "Light jars as one shelf, not a giant glowing wall.",
+        "Teal wet depth contrasts a quieter dry refuge.",
+        "Keep floor edges independent of reflections."
+      ],
+      "comedy_rule": "Grandpa's lecture must not mask movement or enemy warnings.",
+      "new_minimum_art": [
+        "shelf labels",
+        "dry/wet shared material variants"
+      ],
+      "acceptance": [
+        "Empty hook is noticed without an explicit cut.",
+        "Dry path remains legible with reflections reduced.",
+        "Breathing sources and visual cover agree."
+      ],
+      "status": "proposal_not_built",
+      "source_ids": [
+        "R_ART",
+        "R_LEVELS",
+        "R_SCRIPT",
+        "R_DETAILS",
+        "R_PROPS"
+      ]
+    },
+    {
+      "floor_id": "L3",
+      "name": "Bone Smash Basement",
+      "campaign_minutes": 23,
+      "accent": {
+        "name": "Furnace orange",
+        "illustrative_srgb": "#DA813C",
+        "note": "Illustrative display swatch; not a calibrated light value."
+      },
+      "fear_theme_proposal": "Industrial force",
+      "materials": [
+        "painted steel",
+        "exposed worn edges",
+        "soot",
+        "concrete",
+        "open grate"
+      ],
+      "landmark": "Clavicoolar's cage hanging over the furnace before rescue",
+      "navigation": [
+        "Entry shows cage/furnace, first safe route and control landmark.",
+        "First press is observable from outside its danger footprint.",
+        "Post-rescue service loop leads to safe practice before upper catwalk.",
+        "Cover, rail edges and exit read before squad activation."
+      ],
+      "sensory_handoff": [
+        "slow furnace breath",
+        "metal warning",
+        "cartoon BONK",
+        "metallic PING"
+      ],
+      "story_trace": "The zero on the Days Since sign is cleaner than its frame; JS_07 visibly resets it.",
+      "existing_prop_ids": [
+        "SM_BonkPress_Frame",
+        "SM_BonkPress_Ram",
+        "SM_HangingCage",
+        "SM_Furnace",
+        "SM_Catwalk_400",
+        "SM_Pipe_Straight_200",
+        "SM_Pipe_Elbow_90",
+        "SM_Pipe_Valve",
+        "SM_RingLight",
+        "SM_FluorescentLight",
+        "SM_DaysSinceSign",
+        "SM_HammerPegboard",
+        "SM_BonkHammer",
+        "SM_PracticeHelmet"
+      ],
+      "existing_events": [
+        "JS_07 press and sign",
+        "JS_08 Blob split",
+        "JS_09 sniper dot",
+        "Bone Smash handoff",
+        "Headhunter resignation"
+      ],
+      "lighting_recipe": [
+        "Orange furnace frames cage and character.",
+        "Green service practicals stay secondary.",
+        "Fixed-exposure comparison precedes atmosphere.",
+        "Fog must not hide landing, control or retreat."
+      ],
+      "comedy_rule": "Give first PING and the sign flip clear visual space; optional PA/chat waits.",
+      "new_minimum_art": [
+        "auditioned shell",
+        "stairs and landings",
+        "control housing",
+        "cover blocks",
+        "limited railing connectors",
+        "service stripe and safety pictograms"
+      ],
+      "acceptance": [
+        "Cage is over furnace in the pre-rescue state.",
+        "Seven review views preserve target and route.",
+        "Warning works without mirror, strobe or fog.",
+        "No cage lowering, AI or rescue behavior claimed from static scaffold."
+      ],
+      "status": "proposal_not_built",
+      "source_ids": [
+        "R_ART",
+        "R_LEVELS",
+        "R_SCRIPT",
+        "R_DETAILS",
+        "R_PROPS"
+      ]
+    },
+    {
+      "floor_id": "L4",
+      "name": "Rating Chamber",
+      "campaign_minutes": 20,
+      "accent": {
+        "name": "Surgical cold white",
+        "illustrative_srgb": "#D9E8E7",
+        "note": "Illustrative display swatch; not a calibrated light value."
+      },
+      "fear_theme_proposal": "Being exposed and measured",
+      "materials": [
+        "clinical tile",
+        "enamel",
+        "surgical metal",
+        "paper",
+        "dark seating"
+      ],
+      "landmark": "Judge bench and scoreboard inside a surgical courtroom",
+      "navigation": [
+        "Maintain a readable central target beneath the gallery.",
+        "Show Chair silhouette and escape return path before pursuit.",
+        "Keep symmetry graphics distinct from walkable routes."
+      ],
+      "sensory_handoff": [
+        "dry room response",
+        "paddle impacts",
+        "wheel/lamp identity"
+      ],
+      "story_trace": "The door's rating is carefully framed while human records are carelessly stacked.",
+      "existing_prop_ids": [
+        "SM_JudgeBench",
+        "SM_Scoreboard",
+        "SM_ScorePaddle_4",
+        "SM_SymmetryProjector",
+        "SM_OperatingLamp",
+        "SM_DentalChair",
+        "SM_GiantCalipers"
+      ],
+      "existing_events": [
+        "JS_10 Chair",
+        "JS_11 reflection",
+        "JS_12 paddles",
+        "Androjenic music switch"
+      ],
+      "lighting_recipe": [
+        "Cold examination light exposes player and judge.",
+        "Dark gallery retains paddle silhouettes.",
+        "Target and prompt contrast stay stable through phases."
+      ],
+      "comedy_rule": "Music-rating joke uses its scripted window; warning and prompt remain readable.",
+      "new_minimum_art": [
+        "paper record decals",
+        "door-rating composition"
+      ],
+      "acceptance": [
+        "Judge target survives phase lighting.",
+        "Chair is recognizable before it moves.",
+        "Reflection information has an independently readable cue."
+      ],
+      "status": "proposal_not_built",
+      "source_ids": [
+        "R_ART",
+        "R_LEVELS",
+        "R_SCRIPT",
+        "R_DETAILS",
+        "R_PROPS"
+      ]
+    },
+    {
+      "floor_id": "L5",
+      "name": "Glow-Up Graveyard",
+      "campaign_minutes": 24,
+      "accent": {
+        "name": "Moonlight blue",
+        "illustrative_srgb": "#597EBC",
+        "note": "Illustrative display swatch; not a calibrated light value."
+      },
+      "fear_theme_proposal": "Being forgotten and confronting an old self",
+      "materials": [
+        "damp stone",
+        "grass",
+        "dead wood",
+        "metal braces fence",
+        "photo paper"
+      ],
+      "landmark": "Walled roof garden with crypt/dead tree and tower context",
+      "navigation": [
+        "Two readable loops keep the escort bounded.",
+        "Oliver defines the useful light path; baseline broad forms remain readable.",
+        "Before Form creates no small-body route or capsule change.",
+        "Provide a safe pause at Mum grave and photo resolution."
+      ],
+      "sensory_handoff": [
+        "exterior air",
+        "grass and stone footfalls",
+        "localized cloth/breathing",
+        "protected wind/cricket pause"
+      ],
+      "story_trace": "Fresh flowers and a cleared grass edge show continued care at the existing Mum grave.",
+      "existing_prop_ids": [
+        "SM_BracesFence_200",
+        "SM_Tombstone_A_Derek",
+        "SM_Tombstone_B_Gary",
+        "SM_Tombstone_C_Steve",
+        "SM_Tombstone_D_Unknown",
+        "SM_Tombstone_E_Kyle",
+        "SM_Tombstone_F_Mum",
+        "SM_BeforePhoto_Boss"
+      ],
+      "existing_events": [
+        "JS_13 blinking photo",
+        "JS_14 lost light",
+        "JS_15 Stinkley",
+        "JS_16 Before Photo",
+        "quiet photo outro"
+      ],
+      "lighting_recipe": [
+        "Blue moonlight shapes broad exterior forms.",
+        "Green remains a clinic trace.",
+        "Oliver's cone and dimming states must preserve required feedback.",
+        "Reduced-flash setting retains the boss reveal."
+      ],
+      "comedy_rule": "Complete the scripted sincere pause before Oliver's authored release; suppress random jokes.",
+      "new_minimum_art": [
+        "original Kevin school portrait",
+        "fresh flowers",
+        "limited dead-tree silhouette"
+      ],
+      "acceptance": [
+        "Roof garden still belongs to the clinic.",
+        "Escort path is legible in required states.",
+        "Before Form remains six-second invisibility with unchanged scale/collision.",
+        "Quiet beat is free of unrelated PA/chat."
+      ],
+      "status": "proposal_not_built",
+      "source_ids": [
+        "R_ART",
+        "R_LEVELS",
+        "R_SCRIPT",
+        "R_DETAILS",
+        "R_PROPS"
+      ]
+    },
+    {
+      "floor_id": "L6",
+      "name": "Lathered Spa",
+      "campaign_minutes": 18,
+      "accent": {
+        "name": "Pink spa neon",
+        "illustrative_srgb": "#E892AD",
+        "note": "Illustrative display swatch; not a calibrated light value."
+      },
+      "fear_theme_proposal": "Comfort becoming unreliable",
+      "materials": [
+        "glazed tile",
+        "towels",
+        "worn chrome",
+        "shallow water",
+        "opaque foam"
+      ],
+      "landmark": "Pool boundary surrounded by a continuous dry perimeter",
+      "navigation": [
+        "Preview slippery footprint before forced traversal.",
+        "Keep dry path visible at each authored water stage.",
+        "Hose interaction remains distinct from decorative plumbing."
+      ],
+      "sensory_handoff": [
+        "soft steam",
+        "clear tile footsteps",
+        "water-state changes"
+      ],
+      "story_trace": "Towels stacked above a water mark imply improvised flood protection.",
+      "existing_prop_ids": [
+        "SM_SpaBench",
+        "SM_TowelStack",
+        "SM_ShowerHead",
+        "SM_FoamBlob",
+        "SM_Pipe_Valve"
+      ],
+      "existing_events": [
+        "JS_17 slipping Ghoul",
+        "JS_18 condensation",
+        "Dylan hose release"
+      ],
+      "lighting_recipe": [
+        "Pink suggests a commercially soothing space.",
+        "Wetness varies by actual surface role.",
+        "Steam softens distance without hiding landing or hose."
+      ],
+      "comedy_rule": "Keep this floor a breather; slapstick cannot obscure the player's safe direction.",
+      "new_minimum_art": [
+        "shared price-list template",
+        "authored water-stage material states"
+      ],
+      "acceptance": [
+        "Wet, foam and dry surfaces are distinguishable.",
+        "Hose is findable from approach.",
+        "Reduced motion does not remove route information."
+      ],
+      "status": "proposal_not_built",
+      "source_ids": [
+        "R_ART",
+        "R_LEVELS",
+        "R_SCRIPT",
+        "R_DETAILS",
+        "R_PROPS"
+      ]
+    },
+    {
+      "floor_id": "L7",
+      "name": "Runway of the Damned",
+      "campaign_minutes": 21,
+      "accent": {
+        "name": "Stage magenta",
+        "illustrative_srgb": "#BC4F9F",
+        "note": "Illustrative display swatch; not a calibrated light value."
+      },
+      "fear_theme_proposal": "Performing under constant scrutiny",
+      "materials": [
+        "stage wood",
+        "velvet",
+        "mirror glass",
+        "hoodie fabric",
+        "mannequin plastic"
+      ],
+      "landmark": "Bright runway between occupied dark seats and safe stage wings",
+      "navigation": [
+        "Reveal wings and first vent before escalation.",
+        "Use static distant crowd and selected articulated near figures.",
+        "Ordinary sandwich walk remains player controlled."
+      ],
+      "sensory_handoff": [
+        "stage air",
+        "wood footsteps",
+        "selected audience creaks"
+      ],
+      "story_trace": "Clean mirror patch and tape marks support repeated angle-checking; APPLAUSE has no response.",
+      "existing_prop_ids": [
+        "SM_Mannequin",
+        "SM_Mannequin_Hoodie",
+        "SM_StageSpotlight",
+        "SM_MirrorBulbs",
+        "SM_Runway_400",
+        "SM_VentGrate",
+        "SM_ScoreCard_NGMI"
+      ],
+      "existing_events": [
+        "JS_19 audience turn",
+        "JS_20 vent drop",
+        "sandwich walk"
+      ],
+      "lighting_recipe": [
+        "Magenta isolates the stage without blacking out wings.",
+        "Vent silhouette and screws can foreshadow movement.",
+        "Head turns use stable silhouette contrast."
+      ],
+      "comedy_rule": "Reserve whole-audience turn for its authored scare; let ordinary walking be the payoff.",
+      "new_minimum_art": [
+        "APPLAUSE sign",
+        "backstage notes",
+        "selected mannequin head separation/rigging"
+      ],
+      "acceptance": [
+        "Exit wings remain readable under show lighting.",
+        "Required cues survive crowd reduction.",
+        "Near animated mannequins are distinguished from static dressing."
+      ],
+      "status": "proposal_not_built",
+      "source_ids": [
+        "R_ART",
+        "R_LEVELS",
+        "R_SCRIPT",
+        "R_DETAILS",
+        "R_PROPS"
+      ]
+    },
+    {
+      "floor_id": "L8",
+      "name": "Front Camera",
+      "campaign_minutes": 17,
+      "accent": {
+        "name": "Phone white/blue",
+        "illustrative_srgb": "#AAC8E9",
+        "note": "Illustrative display swatch; not a calibrated light value."
+      },
+      "fear_theme_proposal": "An image becoming a prison",
+      "materials": [
+        "black glass",
+        "broad notification panels",
+        "machined camera rings",
+        "mirror frame"
+      ],
+      "landmark": "Large front-camera lens, protected mirror station and Exit Mirror",
+      "navigation": [
+        "One coherent arena with broad routes and cover islands.",
+        "Required mirror information has a direct symbol/state cue.",
+        "Rear-camera interaction is readable before the payoff.",
+        "No new precision platforming route is required by art."
+      ],
+      "sensory_handoff": [
+        "screen/electrical presence",
+        "glass steps",
+        "clear state-change sounds"
+      ],
+      "story_trace": "Familiar ticket, ring and institutional interface shapes recur at camera scale.",
+      "existing_prop_ids": [
+        "SM_FrontCameraLens",
+        "SM_Notification_Platform",
+        "SM_ExitMirror",
+        "SM_KevinPhone",
+        "SM_GrandpasGum",
+        "SM_Ticket5"
+      ],
+      "existing_events": [
+        "JS_22 camera scare",
+        "gum handoff",
+        "rear-camera flip",
+        "Exit Mirror"
+      ],
+      "lighting_recipe": [
+        "White/blue reveals surveillance apparatus.",
+        "Green is a recurring ownership trace.",
+        "Reduced-flash presentation preserves timing/state.",
+        "Reflection fallback must retain essential information."
+      ],
+      "comedy_rule": "Preserve final-lift no-laugh exception and existing finale payoff; no added last-second insult.",
+      "new_minimum_art": [
+        "notification graphics",
+        "rear-camera control graphic",
+        "quality-independent mirror-state icon"
+      ],
+      "acceptance": [
+        "Lens, cover, mirror station and exit are distinct.",
+        "Important cues survive low reflection quality.",
+        "No ending-score change introduced by art."
+      ],
+      "status": "proposal_not_built",
+      "source_ids": [
+        "R_ART",
+        "R_LEVELS",
+        "R_SCRIPT",
+        "R_DETAILS",
+        "R_PROPS"
+      ]
+    }
+  ]
+}

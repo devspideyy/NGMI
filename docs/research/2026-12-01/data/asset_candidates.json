@@ -1,0 +1,690 @@
+[
+  {
+    "checked_at": "2026-12-01",
+    "status": "Proposal",
+    "acquired": false,
+    "ue_import_tested": false,
+    "visual_quality_verified_this_pass": false,
+    "id": "A50",
+    "category": "Architecture",
+    "name": "Modular Industrial Hall Shell",
+    "vendor": "Spec3D",
+    "source_url": "https://www.fab.com/listings/c27be6db-e2bf-4c18-85f8-c5351d9a9589",
+    "priority": "P0",
+    "disposition": "Audition",
+    "floors": [
+      "L3"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": null,
+      "status": "Free explicitly listed; not acquired"
+    },
+    "license_code": "FAB_CONFIRM",
+    "publisher_evidence": [
+      "54 modular pieces; 0.5 m grid; three prefabricated halls with 8 m eaves.",
+      "Publisher specifies UE5.8 project, FBX, GLB/glTF, OBJ, USD and Blender; three LODs and simple convex UCX collision."
+    ],
+    "proposed_use": "Test selected structural pieces around the L3 boiler room; do not adopt the full hall layout as the basement.",
+    "existing_register_refs": [
+      "E11"
+    ],
+    "overlap_or_replacement": "New architectural shell. Retain SM_Furnace, SM_BonkPress_Frame/Ram, SM_HangingCage, SM_Catwalk_400 and original pipes. The paid companion platform kit duplicates existing catwalk work and is not part of this recommendation.",
+    "engine_import_constraints": "Native UE5.8 claimed, exact patch unspecified. Light-metal cladding needs the clinic material treatment. Published 8 m eaves do not establish NGMI ceiling height.",
+    "acceptance_check": "One wall corner, doorway and catwalk junction fit the measured blockout with no light leak, camera collision or navigation snag. Reuse one material family.",
+    "free_or_build_fallback": "Build a small original wall/door/ceiling kit in UE Modeling Mode or Blender using prior T01-T10 materials.",
+    "evidence_level": "Publisher listing and primary documentation; no binary acquisition or UE validation",
+    "license_evidence_urls": [
+      "https://www.fab.com/listings/c27be6db-e2bf-4c18-85f8-c5351d9a9589",
+      "https://www.fab.com/eula"
+    ],
+    "publisher_ai_disclosure": "Fab marks Generated with AI as Yes; the description says Claude was used and no text-to-image or text-to-model generators were used."
+  },
+  {
+    "checked_at": "2026-12-01",
+    "status": "Proposal",
+    "acquired": false,
+    "ue_import_tested": false,
+    "visual_quality_verified_this_pass": false,
+    "id": "A51",
+    "category": "Architecture alternative",
+    "name": "Old Factory Modular",
+    "vendor": "32cm",
+    "source_url": "https://www.fab.com/listings/638bb326-a7ac-487b-b8e6-3769ca60dfed",
+    "priority": "P1",
+    "disposition": "Hold - paid alternative",
+    "floors": [
+      "L3",
+      "L2 service areas"
+    ],
+    "price": {
+      "amount": null,
+      "currency": null,
+      "status": "Current amount not exposed in retrieved listing; verify selected license at acquisition"
+    },
+    "license_code": "FAB_CONFIRM",
+    "publisher_evidence": [
+      "31 structural pieces, 22 stair/railing meshes, three pendant light objects and 40 decals are listed.",
+      "Unreal format; 4K PBR sets and configurable dirt/tint materials; exact supported UE versions are not exposed."
+    ],
+    "proposed_use": "Consider one combined structural/stair/lighting/decal kit only if original construction or A50 leaves a demonstrated L3 gap.",
+    "existing_register_refs": [
+      "E05",
+      "E10",
+      "E11",
+      "E12"
+    ],
+    "overlap_or_replacement": "Do not buy for machines, pipes or containers. If selected, its stair/light/decal coverage may replace separate acquisitions; compare with A56/A65 before spending.",
+    "engine_import_constraints": "Unreal-only format displayed. Check the actual download version and migration path before purchase. No collision/LOD validation performed here.",
+    "acceptance_check": "A representative stair flight, landing and wall corner fit the capsule and original catwalk; imported materials meet the L3 frame budget.",
+    "free_or_build_fallback": "Use A50 or original architecture, original light fixtures, A56 decals and selected existing CC0 surfaces.",
+    "evidence_level": "Publisher listing and primary documentation; no binary acquisition or UE validation",
+    "license_evidence_urls": [
+      "https://www.fab.com/listings/638bb326-a7ac-487b-b8e6-3769ca60dfed",
+      "https://www.fab.com/eula"
+    ]
+  },
+  {
+    "checked_at": "2026-12-01",
+    "status": "Proposal",
+    "acquired": false,
+    "ue_import_tested": false,
+    "visual_quality_verified_this_pass": false,
+    "id": "A52",
+    "category": "Clinical architecture alternative",
+    "name": "Hospital Modular Architecture",
+    "vendor": "Gerard Estalella",
+    "source_url": "https://www.fab.com/listings/95e9454f-cbc4-44b1-b39f-b3b1bf456d4e",
+    "priority": "P1",
+    "disposition": "Hold - later floors",
+    "floors": [
+      "L1",
+      "L4",
+      "L6 corridors"
+    ],
+    "price": {
+      "amount": null,
+      "currency": null,
+      "status": "Current amount not exposed in retrieved listing; verify selected license at acquisition"
+    },
+    "license_code": "FAB_CONFIRM",
+    "publisher_evidence": [
+      "Publisher specifies Unreal Engine 5.8.1 and FBX files for every asset.",
+      "Vintage modular architecture, real-world scale, PBR base-color/normal/ORM and customizable main colors; some meshes have Nanite enabled."
+    ],
+    "proposed_use": "Evaluate a coherent clinical wall/ceiling/floor family after the L3 slice, with the existing original reception and clinical props.",
+    "existing_register_refs": [
+      "E01",
+      "E02",
+      "E09"
+    ],
+    "overlap_or_replacement": "An alternative to older hospital/asylum environment candidates, not another layer to buy alongside them. It does not replace the reception desk, dental chair or operating lamp.",
+    "engine_import_constraints": "UE5.8.1 is a publisher claim, not a tested NGMI import. Module dimensions, mesh count and collision evidence are not exposed.",
+    "acceptance_check": "Inspect a corner, door opening, corridor T-junction and floor seam; confirm module pitch, trim continuity and material-instance workflow.",
+    "free_or_build_fallback": "Build one shared clinical corridor kit using original props and existing T06-T09/T13-T14 materials.",
+    "evidence_level": "Publisher listing and primary documentation; no binary acquisition or UE validation",
+    "license_evidence_urls": [
+      "https://www.fab.com/listings/95e9454f-cbc4-44b1-b39f-b3b1bf456d4e",
+      "https://www.fab.com/eula"
+    ]
+  },
+  {
+    "checked_at": "2026-12-01",
+    "status": "Proposal",
+    "acquired": false,
+    "ue_import_tested": false,
+    "visual_quality_verified_this_pass": false,
+    "id": "A53",
+    "category": "Foliage",
+    "name": "European Black Alder",
+    "vendor": "Quixel Megascans",
+    "source_url": "https://www.fab.com/listings/9de7ce19-5813-42d2-a5f0-5e6447006f72",
+    "priority": "P1",
+    "disposition": "Audition after L3",
+    "floors": [
+      "Prologue",
+      "L5"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": null,
+      "status": "Free explicitly listed; not acquired"
+    },
+    "license_code": "FAB_CONFIRM",
+    "publisher_evidence": [
+      "22 tree variants: nine forest, five field, six saplings and two seedlings.",
+      "Publisher lists season/health/wind controls, LODs and shader quality tiers. Promotional terrain and additional scatter are not included."
+    ],
+    "proposed_use": "Use a few controlled tree silhouettes in the rooftop graveyard and exterior approach, preserving clear escort routes.",
+    "existing_register_refs": [
+      "L01",
+      "P01",
+      "E08"
+    ],
+    "overlap_or_replacement": "Adds a foliage family around the existing Dead Tree landmark and original tombstones; it does not justify replacing the graveyard prop set.",
+    "engine_import_constraints": "Unreal format; supported versions not exposed. Evaluate wind, leaf overdraw and shadow cost on target hardware.",
+    "acceptance_check": "Three selected variants maintain the intended silhouette and navigation visibility at the actual night exposure; compare wind on/off cost.",
+    "free_or_build_fallback": "Use prior P01 Dead Tree sparingly and original low-detail distant silhouettes; do not require a forest system.",
+    "evidence_level": "Publisher listing and primary documentation; no binary acquisition or UE validation",
+    "license_evidence_urls": [
+      "https://www.fab.com/listings/9de7ce19-5813-42d2-a5f0-5e6447006f72",
+      "https://www.fab.com/eula"
+    ]
+  },
+  {
+    "checked_at": "2026-12-01",
+    "status": "Proposal",
+    "acquired": false,
+    "ue_import_tested": false,
+    "visual_quality_verified_this_pass": false,
+    "id": "A54",
+    "category": "Ground dressing model",
+    "name": "Root Cluster 02",
+    "vendor": "Poly Haven / Jenelle van Heerden",
+    "source_url": "https://polyhaven.com/a/root_cluster_02",
+    "priority": "P2",
+    "disposition": "Optional detail",
+    "floors": [
+      "L5"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": null,
+      "status": "Free explicitly listed; not acquired"
+    },
+    "license_code": "PH_CC0",
+    "publisher_evidence": [
+      "CC0 model; FBX, glTF, USD and Blender downloads are listed.",
+      "Publisher displays 2.7 m width and approximately 340K triangles, with texture resolutions through 8K."
+    ],
+    "proposed_use": "One or two rooted graveyard edge details where the camera sees the transition from tree to soil.",
+    "existing_register_refs": [
+      "P01",
+      "E08"
+    ],
+    "overlap_or_replacement": "Fills tree-ground contact detail. Do not buy another dead-tree pack or scatter this dense model across every grave.",
+    "engine_import_constraints": "Interchange formats require material and collision setup; published density is high for repeated small dressing. No UE version claim.",
+    "acceptance_check": "Select a suitable reduced mesh or deliberate Nanite use, verify silhouette and footprint, and ensure it does not obstruct the escort path.",
+    "free_or_build_fallback": "Model a simple root silhouette and blend the base into A55 or existing soil/stone materials.",
+    "evidence_level": "Publisher listing and primary documentation; no binary acquisition or UE validation",
+    "license_evidence_urls": [
+      "https://polyhaven.com/a/root_cluster_02",
+      "https://polyhaven.com/license"
+    ]
+  },
+  {
+    "checked_at": "2026-12-01",
+    "status": "Proposal",
+    "acquired": false,
+    "ue_import_tested": false,
+    "visual_quality_verified_this_pass": false,
+    "id": "A55",
+    "category": "PBR surface",
+    "name": "Leaves Forest Ground",
+    "vendor": "Poly Haven / Dario Barresi and Dimitrios Savva",
+    "source_url": "https://polyhaven.com/a/leaves_forest_ground",
+    "priority": "P1",
+    "disposition": "Audition after L3",
+    "floors": [
+      "L5",
+      "Prologue edges"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": null,
+      "status": "Free explicitly listed; not acquired"
+    },
+    "license_code": "PH_CC0",
+    "publisher_evidence": [
+      "CC0 leaf-litter material with diffuse, roughness, AO, displacement, packed AO/roughness/metal and both DX/GL normal choices.",
+      "1K through 8K resolutions are listed."
+    ],
+    "proposed_use": "Break up bare soil between the rooftop graves and tree bases using a small shared ground material set.",
+    "existing_register_refs": [
+      "T11",
+      "T12",
+      "E08"
+    ],
+    "overlap_or_replacement": "Adds organic ground coverage absent from the earlier metal/tile/concrete shortlist. It is a surface texture, not separate 3D leaves.",
+    "engine_import_constraints": "Build an Unreal material; use a matching normal convention and channel packing. Texture height data alone does not create walkable geometry.",
+    "acceptance_check": "Start at 2K, check repeated patterns and apparent leaf scale from the player's camera, and preserve readable grave inscriptions.",
+    "free_or_build_fallback": "Use a simple authored soil material with a sparse original leaf mask; retain existing stone/concrete paths.",
+    "evidence_level": "Publisher listing and primary documentation; no binary acquisition or UE validation",
+    "license_evidence_urls": [
+      "https://polyhaven.com/a/leaves_forest_ground",
+      "https://polyhaven.com/license"
+    ]
+  },
+  {
+    "checked_at": "2026-12-01",
+    "status": "Proposal",
+    "acquired": false,
+    "ue_import_tested": false,
+    "visual_quality_verified_this_pass": false,
+    "id": "A56",
+    "category": "Decal textures",
+    "name": "Leaks and Decals",
+    "vendor": "matidfk / CGTrader",
+    "source_url": "https://www.cgtrader.com/free-3d-models/textures/decal/leaks-and-decals",
+    "priority": "P0",
+    "disposition": "Audition",
+    "floors": [
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "L6"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": null,
+      "status": "Free explicitly listed; not acquired"
+    },
+    "license_code": "CGT_RF_NO_AI",
+    "publisher_evidence": [
+      "Listing explicitly shows Free, Royalty Free License (no AI), and personal/commercial use.",
+      "32 decal entries include leaks, dirt, mold, moss, rust, webs, a crack and bullet holes; 4K color/roughness/normal/opacity maps are listed."
+    ],
+    "proposed_use": "Use a curated subset of leaks, grime and rust to connect the existing wall/floor materials into one deteriorating clinic.",
+    "existing_register_refs": [
+      "E05",
+      "E12",
+      "T01",
+      "T02"
+    ],
+    "overlap_or_replacement": "Potential free substitute for selected rust/grime coverage in E05/E12. Skip bullet-hole decoration unless the authored scene calls for it.",
+    "engine_import_constraints": "Blend/FBX/OBJ and separate texture files are listed; no native UE decal material or UE version is claimed.",
+    "acceptance_check": "One leak and one grime decal project correctly onto the chosen master material without staining nearby characters or sorting artifacts.",
+    "free_or_build_fallback": "Paint original opacity masks and tint them in a simple Unreal decal material; use the existing rust materials for broad wear.",
+    "evidence_level": "Publisher listing and primary documentation; no binary acquisition or UE validation",
+    "license_evidence_urls": [
+      "https://www.cgtrader.com/free-3d-models/textures/decal/leaks-and-decals",
+      "https://www.cgtrader.com/pages/terms-and-conditions",
+      "https://help.cgtrader.com/hc/en-us/articles/360015124437-Royalty-Free-License"
+    ]
+  },
+  {
+    "checked_at": "2026-12-01",
+    "status": "Proposal",
+    "acquired": false,
+    "ue_import_tested": false,
+    "visual_quality_verified_this_pass": false,
+    "id": "A57",
+    "category": "Practical light distribution",
+    "name": "IES Light Profile Pack",
+    "vendor": "Construct Games",
+    "source_url": "https://www.fab.com/listings/e0131df5-6fcd-42f4-86db-b406a3b4127d",
+    "priority": "P0",
+    "disposition": "Audition",
+    "floors": [
+      "L1",
+      "L3",
+      "L4",
+      "L6",
+      "L7"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": null,
+      "status": "Free explicitly listed; not acquired"
+    },
+    "license_code": "FAB_CONFIRM",
+    "publisher_evidence": [
+      "50 IES profiles and 18 light-function materials are listed.",
+      "Free and Unreal format are visible; exact supported engine versions are not exposed."
+    ],
+    "proposed_use": "Choose two or three repeatable fixture distributions for service corridors, clinic ceiling lights and the L3 furnace approach.",
+    "existing_register_refs": [],
+    "overlap_or_replacement": "Complements SM_FluorescentLight, SM_RingLight, SM_OperatingLamp and SM_StageSpotlight. It is not a fixture mesh, lighting director or replacement for authored light actors.",
+    "engine_import_constraints": "Verify legacy material migration. IES profiles shape Point/Spot/Rect light output; enabling profile intensity changes brightness handling.",
+    "acceptance_check": "Match one profile to one fixture, compare intensity modes under fixed exposure, and test gameplay visibility plus reduced-flicker settings.",
+    "free_or_build_fallback": "Use native Unreal Point/Spot/Rect lights with deliberate attenuation and cone settings.",
+    "evidence_level": "Publisher listing and primary documentation; no binary acquisition or UE validation",
+    "license_evidence_urls": [
+      "https://www.fab.com/listings/e0131df5-6fcd-42f4-86db-b406a3b4127d",
+      "https://www.fab.com/eula"
+    ]
+  },
+  {
+    "checked_at": "2026-12-01",
+    "status": "Proposal",
+    "acquired": false,
+    "ue_import_tested": false,
+    "visual_quality_verified_this_pass": false,
+    "id": "A58",
+    "category": "Character reaction animation",
+    "name": "Horror Animation Pack",
+    "vendor": "conusyntax",
+    "source_url": "https://www.fab.com/listings/1de64ab3-29a6-4412-9543-b15bea666cf9",
+    "priority": "P1",
+    "disposition": "Hold - animation gap only",
+    "floors": [
+      "L1",
+      "L3",
+      "L4",
+      "L5",
+      "L7"
+    ],
+    "price": {
+      "amount": null,
+      "currency": null,
+      "status": "Current amount not exposed in retrieved listing; verify selected license at acquisition"
+    },
+    "license_code": "FAB_CONFIRM",
+    "publisher_evidence": [
+      "50 looping fear/panic/shock/scream/tremble animations and animated fingers are listed.",
+      "Unreal, Unity and original FBX are provided; exact native UE versions are not exposed."
+    ],
+    "proposed_use": "Fill specific reactions such as a rescued NPC flinching or the Headhunter Squad losing composure.",
+    "existing_register_refs": [
+      "C02",
+      "C03"
+    ],
+    "overlap_or_replacement": "Reactions supplement an existing locomotion route. This does not rig SM_Mannequin, add a combat controller or supply the exact comic resignation performance.",
+    "engine_import_constraints": "Requires a compatible skeletal target and retargeting/pose cleanup. FBX availability is not proof of flawless conversion.",
+    "acceptance_check": "After obtaining legitimate evaluation or licensed files, test three intended reactions on the actual original character; verify hands, feet, loop boundaries and transitions before accepting the pack in production.",
+    "free_or_build_fallback": "Use prior C02/C03 for coverage already available and author the short signature gag poses in Control Rig.",
+    "evidence_level": "Publisher listing and primary documentation; no binary acquisition or UE validation",
+    "license_evidence_urls": [
+      "https://www.fab.com/listings/1de64ab3-29a6-4412-9543-b15bea666cf9",
+      "https://www.fab.com/eula"
+    ]
+  },
+  {
+    "checked_at": "2026-12-01",
+    "status": "Proposal",
+    "acquired": false,
+    "ue_import_tested": false,
+    "visual_quality_verified_this_pass": false,
+    "id": "A59",
+    "category": "Enemy locomotion animation",
+    "name": "Zombie Starter",
+    "vendor": "MoCap Online / Motus Digital",
+    "source_url": "https://mocaponline.com/collections/game-animations/products/zombie",
+    "priority": "P2",
+    "disposition": "Hold - license clarification",
+    "floors": [
+      "L1",
+      "L3",
+      "L5"
+    ],
+    "price": {
+      "amount": 13.99,
+      "currency": "USD",
+      "status": "STARTER displayed at US$13.99; advertised cart discount not applied or verified; taxes/final quote unknown"
+    },
+    "license_code": "MCO_HOLD",
+    "publisher_evidence": [
+      "Starter lists 26 actions with root-motion and in-place versions; Unreal and FBX formats are available.",
+      "Unreal delivery is described on a UE4 skeleton with source FBX. This is animation content, not enemy AI."
+    ],
+    "proposed_use": "An optional compact shambling/chasing set for Sub-5 Ghouls if the existing free motion route leaves a documented movement gap.",
+    "existing_register_refs": [
+      "C02",
+      "C03"
+    ],
+    "overlap_or_replacement": "Do not replace the five earned powers, bosses or original character identities with a generic zombie game. No Pro/Basic bundle is recommended.",
+    "engine_import_constraints": "Retarget UE4-skeleton motion to the selected original rig and reconcile animation speed with movement. Publisher license pages differ on project scope and mention single-computer terms.",
+    "acceptance_check": "Before acquisition, establish terms for the two collaborators and this project; then test idle-walk-chase-stop on the actual rig without foot sliding.",
+    "free_or_build_fallback": "Keep the C02/C03 prototype route and create a small authored movement set if their already-recorded terms and available clips cover the need.",
+    "evidence_level": "Publisher listing and primary documentation; no binary acquisition or UE validation",
+    "license_evidence_urls": [
+      "https://mocaponline.com/collections/game-animations/products/zombie",
+      "https://mocaponline.com/pages/standard-license",
+      "https://mocaponline.com/pages/licensing",
+      "https://faq.mocaponline.com/en/articles/14068214-licensing-faq-what-can-i-use-these-animations-for"
+    ]
+  },
+  {
+    "checked_at": "2026-12-01",
+    "status": "Proposal",
+    "acquired": false,
+    "ue_import_tested": false,
+    "visual_quality_verified_this_pass": false,
+    "id": "A60",
+    "category": "Rigged character alternative",
+    "name": "Patient",
+    "vendor": "Dary Palasky",
+    "source_url": "https://www.fab.com/listings/8072b37d-e29c-485f-92e9-20188abb5deb",
+    "priority": "P2",
+    "disposition": "Hold - identity and rig audition",
+    "floors": [
+      "L1",
+      "L4"
+    ],
+    "price": {
+      "amount": null,
+      "currency": null,
+      "status": "Current amount not exposed in retrieved listing; verify selected license at acquisition"
+    },
+    "license_code": "FAB_CONFIRM",
+    "publisher_evidence": [
+      "Publisher lists a UE5 skeleton, 52 facial morph targets, six facial emotions, two skins and 58,685 triangles.",
+      "Unreal/Unity formats, color customization and cloth simulation are listed; an included locomotion set is not specified."
+    ],
+    "proposed_use": "Consider one adaptable background-patient body only if original character construction becomes the critical blocker.",
+    "existing_register_refs": [
+      "C01",
+      "C02"
+    ],
+    "overlap_or_replacement": "Alternative to building another original humanoid body. It does not replace Kevin or any named fictional host, and does not address the mechanical enemy props.",
+    "engine_import_constraints": "'UE5 Skeleton' is not a verified skeleton-hierarchy or exact-version guarantee. Confirm retargeting, facial controls and cloth cost.",
+    "acceptance_check": "Review the actual design for the clinic, remove unwanted gore treatments, verify one movement loop and create an original identity that follows the repo's likeness rules.",
+    "free_or_build_fallback": "Use an original MetaHuman/other already-licensed humanoid body under prior C01/C02 planning, or simplify one original clinic NPC.",
+    "evidence_level": "Publisher listing and primary documentation; no binary acquisition or UE validation",
+    "license_evidence_urls": [
+      "https://www.fab.com/listings/8072b37d-e29c-485f-92e9-20188abb5deb",
+      "https://www.fab.com/eula"
+    ]
+  },
+  {
+    "checked_at": "2026-12-01",
+    "status": "Proposal",
+    "acquired": false,
+    "ue_import_tested": false,
+    "visual_quality_verified_this_pass": false,
+    "id": "A61",
+    "category": "Background panorama and lighting reference",
+    "name": "Industrial Pipe & Valve 01",
+    "vendor": "Poly Haven / Philip Modin",
+    "source_url": "https://polyhaven.com/a/industrial_pipe_and_valve_01",
+    "priority": "P1",
+    "disposition": "Optional background audition",
+    "floors": [
+      "L3 inaccessible service bay"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": null,
+      "status": "Free explicitly listed; not acquired"
+    },
+    "license_code": "PH_CC0",
+    "publisher_evidence": [
+      "CC0 industrial-interior HDRI with warm artificial lighting; HDR/EXR versions up to 16K are listed.",
+      "The asset page offers an original 8K tonemapped JPG, displayed as 6.24 MB."
+    ],
+    "proposed_use": "Test a perspective-limited view into an inaccessible service bay or a lighting-reference swatch; keep playable paths as real geometry.",
+    "existing_register_refs": [
+      "H03",
+      "H05"
+    ],
+    "overlap_or_replacement": "Adds a warm industrial reference to the old warehouse/waterworks choices. Acquire only if that specific view cannot be built economically with existing props.",
+    "engine_import_constraints": "JPG is a display image, not HDR illumination or a PBR material. A flat card has no parallax or collision; HDRI lighting can brighten an enclosed scene unintentionally.",
+    "acceptance_check": "View the card from the permitted camera range and verify perspective, scale and apparent depth; separately audition HDR/EXR only if lighting use is intended.",
+    "free_or_build_fallback": "Use a small original distant-wall kitbash with the existing furnace and pipe silhouettes, or prior H03/H05 where appropriate.",
+    "evidence_level": "Publisher listing and primary documentation; no binary acquisition or UE validation",
+    "license_evidence_urls": [
+      "https://polyhaven.com/a/industrial_pipe_and_valve_01",
+      "https://polyhaven.com/license"
+    ]
+  },
+  {
+    "checked_at": "2026-12-01",
+    "status": "Proposal",
+    "acquired": false,
+    "ue_import_tested": false,
+    "visual_quality_verified_this_pass": false,
+    "id": "A62",
+    "category": "Night sky background",
+    "name": "Qwantani Night (Pure Sky)",
+    "vendor": "Poly Haven / Greg Zaal and Jarod Guest",
+    "source_url": "https://polyhaven.com/a/qwantani_night_puresky",
+    "priority": "P1",
+    "disposition": "Optional background audition",
+    "floors": [
+      "Prologue",
+      "L5",
+      "L8 distant sky"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": null,
+      "status": "Free explicitly listed; not acquired"
+    },
+    "license_code": "PH_CC0",
+    "publisher_evidence": [
+      "CC0 edited sky-only night panorama, with HDR/EXR resolutions up to 24K.",
+      "The original 8K tonemapped JPG is listed at 30.31 MB."
+    ],
+    "proposed_use": "Use the sky-only source where the clinic needs its own roofline and skyline without a photographed golf course or landscape.",
+    "existing_register_refs": [
+      "H01",
+      "H02",
+      "H06"
+    ],
+    "overlap_or_replacement": "Alternative to the existing night panoramas, not a requirement to download a third complete background set. Preserves the authored rooftop silhouette.",
+    "engine_import_constraints": "JPG suits a displayed sky image; HDR/EXR suits lighting experiments. Neither supplies buildings, ground or the clinic horizon.",
+    "acceptance_check": "Keep the authored silhouette readable, compare star visibility against the planned urban light level, and test the chosen texture resolution.",
+    "free_or_build_fallback": "Retain prior H02/H06 with appropriately constructed foreground occlusion, or author a simple dark sky.",
+    "evidence_level": "Publisher listing and primary documentation; no binary acquisition or UE validation",
+    "license_evidence_urls": [
+      "https://polyhaven.com/a/qwantani_night_puresky",
+      "https://polyhaven.com/license"
+    ]
+  },
+  {
+    "checked_at": "2026-12-01",
+    "status": "Proposal",
+    "acquired": false,
+    "ue_import_tested": false,
+    "visual_quality_verified_this_pass": false,
+    "id": "A63",
+    "category": "Reference scene",
+    "name": "Derelict Corridor Megascans Sample",
+    "vendor": "Quixel Megascans",
+    "source_url": "https://www.fab.com/listings/d825ff9c-77da-45a4-9619-c989e6dfdda6",
+    "priority": "P1",
+    "disposition": "Reference only initially",
+    "floors": [
+      "L1",
+      "L2",
+      "L3",
+      "L4"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": null,
+      "status": "Free explicitly listed; not acquired"
+    },
+    "license_code": "FAB_CONFIRM",
+    "publisher_evidence": [
+      "Free Unreal sample of deteriorated corridors, layered surfaces, clutter and atmospheric lighting.",
+      "Publisher warns that project size and fidelity can make initial loading slow; exact version is not exposed."
+    ],
+    "proposed_use": "Study material layering, debris placement and light contrast in a separate project; recreate one principle in the compact L3 look-development room.",
+    "existing_register_refs": [
+      "L01",
+      "E01",
+      "E02"
+    ],
+    "overlap_or_replacement": "Not another ready-made campaign and not a reason to migrate an entire environment into NGMI.",
+    "engine_import_constraints": "Match the available sample version to an installed compatible engine. Migration dependencies, texture memory and package cost need inspection.",
+    "acceptance_check": "Produce one small before/after NGMI comparison that demonstrates the learned material or lighting principle without importing the whole scene.",
+    "free_or_build_fallback": "Study the publisher showcase and rebuild the principle using original geometry and prior CC0 materials.",
+    "evidence_level": "Publisher listing and primary documentation; no binary acquisition or UE validation",
+    "license_evidence_urls": [
+      "https://www.fab.com/listings/d825ff9c-77da-45a4-9619-c989e6dfdda6",
+      "https://www.fab.com/eula"
+    ]
+  },
+  {
+    "checked_at": "2026-12-01",
+    "status": "Proposal",
+    "acquired": false,
+    "ue_import_tested": false,
+    "visual_quality_verified_this_pass": false,
+    "id": "A64",
+    "category": "Reference and technical sample",
+    "name": "Content Examples",
+    "vendor": "Epic Games",
+    "source_url": "https://www.fab.com/listings/4d251261-d98c-48e2-baee-8f4e47c67091",
+    "priority": "P0",
+    "disposition": "Reference",
+    "floors": [
+      "All floors"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": null,
+      "status": "Free explicitly listed; not acquired"
+    },
+    "license_code": "EPIC_SAMPLE_CONFIRM",
+    "publisher_evidence": [
+      "Free Unreal sample; topics include animation, audio, Blueprints, materials and physics.",
+      "Official documentation identifies Decals, Animation Retargeting and FBX Import Options examples and permits use of examples in one's own levels."
+    ],
+    "proposed_use": "Use focused sample maps to learn the exact decal, import or retargeting task currently blocking the slice.",
+    "existing_register_refs": [
+      "C03"
+    ],
+    "overlap_or_replacement": "Complements the prior Game Animation Sample. It does not replace NGMI's gameplay framework or justify migrating unrelated demonstrations.",
+    "engine_import_constraints": "Select a compatible engine version in the Launcher; the default web documentation may describe a newer engine than the project baseline.",
+    "acceptance_check": "Complete one isolated decal/import/retarget exercise and reproduce it with an NGMI asset; record the project version actually used.",
+    "free_or_build_fallback": "Follow the corresponding free Epic documentation and build the small test manually.",
+    "evidence_level": "Publisher listing and primary documentation; no binary acquisition or UE validation",
+    "license_evidence_urls": [
+      "https://www.fab.com/listings/4d251261-d98c-48e2-baee-8f4e47c67091",
+      "https://dev.epicgames.com/documentation/unreal-engine/content-examples-sample-project-for-unreal-engine?lang=en-US"
+    ]
+  },
+  {
+    "checked_at": "2026-12-01",
+    "status": "Proposal",
+    "acquired": false,
+    "ue_import_tested": false,
+    "visual_quality_verified_this_pass": false,
+    "id": "A65",
+    "category": "Practical fixture model",
+    "name": "Industrial Wall Lamp",
+    "vendor": "Poly Haven / Kuutti Siitonen",
+    "source_url": "https://polyhaven.com/a/industrial_wall_lamp",
+    "priority": "P1",
+    "disposition": "Optional fixture audition",
+    "floors": [
+      "L2",
+      "L3",
+      "L6 service areas"
+    ],
+    "price": {
+      "amount": 0,
+      "currency": null,
+      "status": "Free explicitly listed; not acquired"
+    },
+    "license_code": "PH_CC0",
+    "publisher_evidence": [
+      "CC0 rusted caged wall fixture; publisher displays 0.4 m height and approximately 4K triangles.",
+      "FBX/glTF/USD/Blender formats and separate emissive, glass and PBR texture channels are listed."
+    ],
+    "proposed_use": "Add one consistent service-area sconce family only where the existing ceiling fixtures do not provide a useful silhouette.",
+    "existing_register_refs": [],
+    "overlap_or_replacement": "Complements the original 400-triangle SM_FluorescentLight and safe-room RingLight; do not replace those story-recognizable fixtures.",
+    "engine_import_constraints": "Material assembly, glass treatment, collision and a separate Unreal light actor remain integration work; emissive textures are not a complete practical-light setup.",
+    "acceptance_check": "Test at normal first-person distance, keep shader complexity appropriate, and pair with one deliberately chosen native light or A57 profile.",
+    "free_or_build_fallback": "Build a simple original wall fixture or use the existing fluorescent mesh where the scene does not need a distinctive sconce.",
+    "evidence_level": "Publisher listing and primary documentation; no binary acquisition or UE validation",
+    "license_evidence_urls": [
+      "https://polyhaven.com/a/industrial_wall_lamp",
+      "https://polyhaven.com/license"
+    ]
+  }
+]

@@ -1,0 +1,342 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-01",
+  "sources": [
+    {
+      "id": "AUD-S01",
+      "title": "Tim Beek — Horror Music Pack",
+      "url": "https://timbeek.itch.io/horror-music-pack",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "Product, displayed sale/list price, Premium license summary, WAV/OGG. No purchase or audition."
+    },
+    {
+      "id": "AUD-S02",
+      "title": "Tim Beek — creator-linked pack file overview",
+      "url": "https://docs.google.com/document/d/e/2PACX-1vSWkxtlHOvwlcVpsmgtAUvMlireLzSeSVQahsWrzzZFFXg5eI6pywAFyh2dpN7vyM3s5xPk3EvPsg43/pub",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "Specific loops and alternate mixes; page lists 67 file entries, not 67 unique compositions."
+    },
+    {
+      "id": "AUD-S03",
+      "title": "Tim Beek — Q&A",
+      "url": "https://timbeek.com/q-and-a",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "Premium commercial use, modification, source redistribution and content identification restrictions; commission license categories."
+    },
+    {
+      "id": "AUD-S04",
+      "title": "Ovani Sound — Horror Music Pack Vol. 2",
+      "url": "https://ovanisound.com/products/horror-music-pack-vol-2",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "10 compositions with five versions each; loop claim is tied to vendor plugin; displayed sale/list price."
+    },
+    {
+      "id": "AUD-S05",
+      "title": "Ovani Sound — Sci Fi Horror Music Pack Vol. 1",
+      "url": "https://ovanisound.com/products/sci-fi-horror-music-pack-vol-1",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "10 compositions, five versions each, 48 kHz/24-bit; vendor-plugin loop qualification."
+    },
+    {
+      "id": "AUD-S06",
+      "title": "Ovani Sound — Horror & Suspense Sound FX Pack Vol. 4",
+      "url": "https://ovanisound.com/products/horror-suspense-sound-fx-pack-vol-4",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "178 advertised sounds; categories and format; displayed sale/list price."
+    },
+    {
+      "id": "AUD-S07",
+      "title": "Ovani Sound — Terms of service",
+      "url": "https://ovanisound.com/policies/terms-of-service",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "Commercial integrated games/streaming permitted; no raw redistribution or conflicting copyright claims. Scope is PC UE5; no claim about Roblox rights."
+    },
+    {
+      "id": "AUD-S08",
+      "title": "Dark Fantasy Studio — HAUNTED",
+      "url": "https://darkfantasystudio.itch.io/haunted",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "21 tracks; WAV/MP3 normal/seamless; creator credit request; displayed sale/list price."
+    },
+    {
+      "id": "AUD-S09",
+      "title": "Dark Fantasy Studio — creator catalog",
+      "url": "https://darkfantasystudio.itch.io/",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "Creator states packs allow commercial/personal projects; catalog and individual page prices/specifications can disagree."
+    },
+    {
+      "id": "AUD-S10",
+      "title": "Dark Fantasy Studio — home/licensing summary",
+      "url": "https://darkfantasystudio.com/accueil",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "General permanent license/no-attribution summary differs from HAUNTED product credit request; do not silently choose the looser wording."
+    },
+    {
+      "id": "AUD-S11",
+      "title": "Scott Buckley — Descent",
+      "url": "https://www.scottbuckley.com.au/library/descent/",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "CC-BY 4.0 track; MP3 full mix, no alternate mix advertised."
+    },
+    {
+      "id": "AUD-S12",
+      "title": "Scott Buckley — Machina",
+      "url": "https://www.scottbuckley.com.au/library/machina/",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "CC-BY 4.0 electronic ambient track; MP3, no alternate mix advertised."
+    },
+    {
+      "id": "AUD-S13",
+      "title": "Scott Buckley — Sanctuary",
+      "url": "https://www.scottbuckley.com.au/library/sanctuary/",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "CC-BY 4.0 piano/strings/synth track; full mix only on page."
+    },
+    {
+      "id": "AUD-S14",
+      "title": "Scott Buckley — Using This Music",
+      "url": "https://www.scottbuckley.com.au/library/using-this-music/",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "Attribution and video-description/claim guidance; creator requests no isolated resale or Content ID registration."
+    },
+    {
+      "id": "AUD-S15",
+      "title": "Creative Commons — Attribution 4.0 deed",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "Commercial adaptation allowed with credit, license link, modification notice and no additional restrictions."
+    },
+    {
+      "id": "AUD-S16",
+      "title": "Abstraction / Tallbeard Studios — FREE Music Loop Bundle",
+      "url": "https://tallbeard.itch.io/music-loop-bundle",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "Specific CC0 pack, over 200 songs, modular downloads; no subjective audio assessment."
+    },
+    {
+      "id": "AUD-S17",
+      "title": "Tallbeard Studios — 54 New Modular Songs Added",
+      "url": "https://tallbeard.itch.io/music-loop-bundle/devlog/970238/54-new-modular-songs-added",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "Troubadeck subset has matching duration/arrangement, different chords; useful scheduling exercise."
+    },
+    {
+      "id": "AUD-S18",
+      "title": "Kenney — Impact Sounds",
+      "url": "https://kenney.nl/assets/impact-sounds",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "130 files; CC0 and free download. Individual filenames not inspected."
+    },
+    {
+      "id": "AUD-S19",
+      "title": "Creative Commons — CC0 deed",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "Commercial copying, modification, distribution and performance permitted; no endorsement implied."
+    },
+    {
+      "id": "AUD-S20",
+      "title": "Dark Fantasy Studio / Noise Alchemy — METALLIC",
+      "url": "https://darkfantasystudio.itch.io/metallic-sfx-pack",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "50 metallic effects; product page commercial/no-attribution statement and EUR9 displayed; index discount differs."
+    },
+    {
+      "id": "AUD-S21",
+      "title": "Noise Alchemy — SLIMY TEXTURE",
+      "url": "https://darkfantasystudio.itch.io/slimy-texture-sfx-pack",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "14 effects, four advertised loops; 16-bit stereo specification differs from creator-index 24-bit blanket label."
+    },
+    {
+      "id": "AUD-S22",
+      "title": "Nicolas Jeudy — SLIMY TEXTURE creator product announcement",
+      "url": "https://forums.unrealengine.com/t/dark-fantasy-studio-1-slimy-texture-14-horror-sound-effects/2846881",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "Creator explicitly describes commercial games, trailers, YouTube/Twitch; actual store transaction terms still govern."
+    },
+    {
+      "id": "AUD-S23",
+      "title": "BOOM Library — Cinematic Horror",
+      "url": "https://www.boomlibrary.com/sound-effects/cinematic-horror/",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "Construction Kit and Designed are distinct; edition prices and annual label need checkout clarification."
+    },
+    {
+      "id": "AUD-S24",
+      "title": "BOOM Library — Harbor & Industrial",
+      "url": "https://www.boomlibrary.com/sound-effects/harbor-industrial/",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "146 files; 24-bit/48 kHz; most loopable; displayed price and buyout/subscription ambiguity."
+    },
+    {
+      "id": "AUD-S25",
+      "title": "BOOM Library — regular EULA",
+      "url": "https://www.boomlibrary.com/terms-conditions-regular/",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "Single vs multi-user, buyout vs subscription, synced use, raw redistribution and fingerprinting clauses."
+    },
+    {
+      "id": "AUD-E01",
+      "title": "Epic — MetaSounds Quick Start",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/metasounds-quick-start?lang=en-US",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "Audio Component and Set Float Parameter pattern; live documentation may default to 5.9."
+    },
+    {
+      "id": "AUD-E02",
+      "title": "Epic — MetaSounds Reference Guide",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/metasounds-reference-guide-in-unreal-engine",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "MetaSound inputs, interfaces and graph concepts; inspect installed 5.8.4 equivalents."
+    },
+    {
+      "id": "AUD-E03",
+      "title": "Epic — MetaSound Function Nodes Reference",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/metasound-function-nodes-reference-guide-in-unreal-engine",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "Wave Player timing, loop start/duration, On Finished and On Nearly Finished."
+    },
+    {
+      "id": "AUD-E04",
+      "title": "Epic — Quartz Overview",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/overview-of-quartz-in-unreal-engine?lang=en-US",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "Ahead-of-time audio scheduling; game/audio thread distinction; Play Quantized and event subscriptions."
+    },
+    {
+      "id": "AUD-E05",
+      "title": "Epic — Create New Clock",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/BlueprintAPI/QuartzClockHandle/CreateNewClock",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "Exact Blueprint function name and clock settings/handle."
+    },
+    {
+      "id": "AUD-E06",
+      "title": "Epic — Play Quantized",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/BlueprintAPI/Audio/Components/Audio/PlayQuantized",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "Exact Audio Component function, clock handle and quantization boundary."
+    },
+    {
+      "id": "AUD-E07",
+      "title": "Epic — Sound Classes",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/sound-classes-in-unreal-engine",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "Category control, submix routing, Sound Mixes and loading policies."
+    },
+    {
+      "id": "AUD-E08",
+      "title": "Epic — SetSoundMixClassOverride",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/API/Runtime/Engine/UGameplayStatics/SetSoundMixClassOverride?lang=en-US",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "Blueprint-callable volume/pitch/class override and interpolation time."
+    },
+    {
+      "id": "AUD-E09",
+      "title": "Epic — Submixes Overview",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/overview-of-submixes-in-unreal-engine",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "Base submix plus additional sends, effect chains, Audio Volume integration."
+    },
+    {
+      "id": "AUD-E10",
+      "title": "Epic — Sound Concurrency Reference",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/sound-concurrency-reference-guide?lang=en-US",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "Max Count, Limit to Owner and resolution rules; project caps must be measured."
+    },
+    {
+      "id": "AUD-E11",
+      "title": "Epic — Importing Audio Files",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/importing-audio-files?lang=en-US",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "Current docs describe 16-bit internal import conversion; conservative import master proposed."
+    },
+    {
+      "id": "AUD-E12",
+      "title": "Epic — Sound Attenuation",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/sound-attenuation-in-unreal-engine?lang=en-US",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "Spatialization/attenuation/filtering controls; perceptual distance is an authored test."
+    },
+    {
+      "id": "AUD-E13",
+      "title": "Epic — Audio Modulation Quick Start",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/audio-modulation-quick-start-guide?lang=en-US",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "Optional later Control Bus alternative; modulation does not inherit the Sound Class reference hierarchy."
+    },
+    {
+      "id": "AUD-E14",
+      "title": "Epic — Audio Insights (5.8 page)",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/audio-insights-in-unreal-engine?application_version=5.8",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "Runtime source, bus and submix inspection in PIE/standalone; no profile performed here."
+    },
+    {
+      "id": "AUD-E15",
+      "title": "Epic — AI Perception",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/ai-perception-in-unreal-engine",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "AI Hearing receives Report Noise Event; sound playback is not itself a gameplay-hearing contract."
+    },
+    {
+      "id": "AUD-E16",
+      "title": "Microsoft — XAG 105 Audio accessibility",
+      "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/105",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "Independent volume categories, mono and pause recommendations. Reference guidance, not an NGMI certification."
+    },
+    {
+      "id": "AUD-E17",
+      "title": "Microsoft — XAG 104 Subtitles and captions",
+      "url": "https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/104",
+      "checked_on": "2026-12-01",
+      "source_type": "primary",
+      "supports": "Speech subtitles and important non-speech captions, including source/tone where meaningful."
+    }
+  ]
+}
